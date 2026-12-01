@@ -14,7 +14,8 @@ export function validatePages(BASE_URL, games, generatedSeasonUrls, rootDir) {
     path.join(rootDir, 'events/index.html'),
     path.join(rootDir, 'changelog/index.html'),
     path.join(rootDir, 'donate/index.html'),
-    path.join(rootDir, 'privacy/index.html')
+    path.join(rootDir, 'privacy/index.html'),
+    path.join(rootDir, 'games/diablo-iv/boss-loot/index.html')
   ];
 
   for (const game of games) {

@@ -51,7 +51,7 @@
     <link rel="alternate" hreflang="en" href="https://seasonforge.online/privacy/?lang=en" />
     <link rel="alternate" hreflang="ru" href="https://seasonforge.online/privacy/?lang=ru" />
   </head>
-  <body>
+    <body>
     <div id="hero-parallax-bg" class="hero-parallax-bg" aria-hidden="true">
       <img src="../assets/images/hero-parallax/bg.webp" class="hero-parallax__layer hero-parallax__bg" alt="" />
       <img src="../assets/images/hero-parallax/body.webp" class="hero-parallax__layer hero-parallax__body" alt="" />
@@ -59,222 +59,55 @@
       <img src="../assets/images/hero-parallax/eyes.webp" class="hero-parallax__layer hero-parallax__eyes" alt="" />
       <div class="hero-parallax__overlay"></div>
     </div>
-
-    <header class="app-header">
-      <a href="../" class="app-header__logo-block" style="text-decoration: none; color: inherit;">
-        <div class="app-header__icon" style="padding: 0; overflow: hidden; background: transparent; border: none;">
-          <img src="../assets/favicon.png" alt="SeasonForge Icon" style="width: 100%; height: 100%; object-fit: cover; border-radius: inherit;" />
-        </div>
-        <div>
-          <h1 class="app-header__title">SeasonForge</h1>
-          <p class="app-header__subtitle" id="app-header-subtitle">Monitoring current and upcoming seasons of major action RPGs</p>
-        </div>
-      </a>
-      <div class="app-header__right-block">
-        <div class="app-header__tools">
-          <div id="lang-switcher" class="lang-switcher">
-            <button class="header-neon-btn lang-switcher__btn lang-switcher__btn--toggle" id="btn-lang-toggle" title="Switch language">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-              <span id="lbl-lang-text">RU</span>
-            </button>
-          </div>
-          <a href="../" class="header-neon-btn" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem;">
-            ← <span id="lbl-back-to-tracker">Back to Tracker</span>
+    <div class="maintenance-shell">
+      <header class="maintenance-header">
+        <div class="app-header__logo-block">
+          <a href="/" class="app-header__icon" style="padding: 0; overflow: hidden; background: transparent; border: none; display: block; text-decoration: none;">
+            <img src="../assets/favicon.png" alt="SeasonForge Icon" style="width: 100%; height: 100%; object-fit: cover; border-radius: inherit;" />
+          </a>
+          <a href="/" style="text-decoration: none; color: inherit;">
+            <h1 class="app-header__title">SeasonForge</h1>
           </a>
         </div>
-      </div>
-    </header>
+        <div class="maintenance-header__tools">
+          <button id="maintenance-lang-btn" class="header-neon-btn lang-switcher__btn lang-switcher__btn--toggle" title="Переключить на русский">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <span>EN</span>
+          </button>
+          <button id="feedback-trigger-btn" class="header-neon-btn feedback-trigger-btn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <span id="lbl-feedback-btn">Feedback</span>
+          </button>
+        </div>
+      </header>
 
-    <div style="max-width: 900px; margin: 0 auto; padding: 1.5rem 1rem; position: relative; z-index: var(--z-base);">
-      <nav class="breadcrumbs" style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: var(--muted); margin-bottom: 1.25rem;">
-        <a href="../" class="breadcrumbs__link" style="color: var(--text-accent); text-decoration: none;">Home</a>
-        <span class="breadcrumbs__separator" style="opacity: 0.4;">/</span>
-        <span class="breadcrumbs__current" style="color: var(--text); font-weight: 600;">Privacy Policy</span>
-      </nav>
-
-      <main class="privacy-content" style="width: 100%;">
-        <article style="padding: 2.25rem; background: var(--panel); border: 1px solid var(--border); border-radius: var(--radius-lg); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); box-shadow: var(--shadow-card);">
-          
-          <!-- RUSSIAN VERSION -->
-          <div id="privacy-ru" class="privacy-lang-section">
-            <h1 style="font-size: 1.85rem; font-weight: 800; color: var(--text); margin-top: 0; margin-bottom: 0.5rem; letter-spacing: 0.01em;">Политика конфиденциальности</h1>
-            <p style="color: var(--muted); font-size: 0.85rem; margin-bottom: 2rem;">Последнее обновление: 24 июля 2026 г.</p>
-
-            <section style="margin-bottom: 1.75rem;">
-              <h2 style="font-size: 1.25rem; font-weight: 700; color: var(--text-accent); margin-bottom: 0.6rem;">1. Общие положения</h2>
-              <p style="color: #cbd5e1; line-height: 1.65; margin: 0;">
-                Настоящая Политика конфиденциальности определяет порядок обработки и защиты информации о пользователях веб-сайта <strong>SeasonForge</strong> (<a href="https://seasonforge.online" style="color: var(--text-accent); text-decoration: underline;">seasonforge.online</a>) и мобильного приложения SeasonForge (далее — «Сервис»).
-              </p>
-            </section>
-
-            <section style="margin-bottom: 1.75rem;">
-              <h2 style="font-size: 1.25rem; font-weight: 700; color: var(--text-accent); margin-bottom: 0.6rem;">2. Какую информацию мы собираем</h2>
-              <p style="color: #cbd5e1; line-height: 1.65; margin-bottom: 0.75rem;">
-                Мы стремимся минимизировать сбор персональных данных и не требуем обязательной регистрации аккаунта:
-              </p>
-              <ul style="color: #cbd5e1; line-height: 1.65; padding-left: 1.25rem; margin: 0;">
-                <li style="margin-bottom: 0.5rem;"><strong style="color: var(--text);">Локальные настройки:</strong> Ваше предпочтение языка (RU/EN) и выбор активных игр сохраняются исключительно локально на вашем устройстве (в <code>localStorage</code> веб-браузера или памяти приложения).</li>
-                <li style="margin-bottom: 0.5rem;"><strong style="color: var(--text);">Данные обратной связи:</strong> Если вы отправляете нам сообщение через форму обратной связи, мы получаем текст вашего сообщения, тип обращения, технические параметры браузера/устройства и указанный вами e-mail (если вы решили его предоставить для ответа).</li>
-                <li style="margin-bottom: 0.5rem;"><strong style="color: var(--text);">Анонимная аналитика:</strong> Мы используем Google Analytics для агрегированного подсчета посещений, анализа популярности страниц и стабильности работы приложения. Эти данные не содержат идентифицирующих вас сведений.</li>
-              </ul>
-            </section>
-
-            <section style="margin-bottom: 1.75rem;">
-              <h2 style="font-size: 1.25rem; font-weight: 700; color: var(--text-accent); margin-bottom: 0.6rem;">3. Цели использования данных</h2>
-              <p style="color: #cbd5e1; line-height: 1.65; margin-bottom: 0.75rem;">
-                Собранная информация используется исключительно для:
-              </p>
-              <ul style="color: #cbd5e1; line-height: 1.65; padding-left: 1.25rem; margin: 0;">
-                <li style="margin-bottom: 0.35rem;">Обеспечения корректной работы сервиса и сохранения ваших пользовательских настроек;</li>
-                <li style="margin-bottom: 0.35rem;">Обработки обращений и ответов на ваши вопросы по улучшению сервиса;</li>
-                <li>Анализа производительности, исправления ошибок и оптимизации отображения таймеров сезонов.</li>
-              </ul>
-            </section>
-
-            <section style="margin-bottom: 1.75rem;">
-              <h2 style="font-size: 1.25rem; font-weight: 700; color: var(--text-accent); margin-bottom: 0.6rem;">4. Передача данных третьим лицам</h2>
-              <p style="color: #cbd5e1; line-height: 1.65; margin: 0;">
-                Мы не продаём, не передаём и не разглашаем ваши данные третьим лицам. Исключение составляют стандартные анонимизированные данные, собираемые аналитическим сервисом Google Analytics в соответствии с его политикой конфиденциальности.
-              </p>
-            </section>
-
-            <section style="margin-bottom: 1.75rem;">
-              <h2 style="font-size: 1.25rem; font-weight: 700; color: var(--text-accent); margin-bottom: 0.6rem;">5. Безопасность и хранение</h2>
-              <p style="color: #cbd5e1; line-height: 1.65; margin: 0;">
-                Все соединения с Сервисом защищены шифрованием HTTPS (SSL/TLS). Данные обратной связи хранятся в защищённом хранилище и удаляются по мере обработки.
-              </p>
-            </section>
-
-            <section style="margin-bottom: 1rem;">
-              <h2 style="font-size: 1.25rem; font-weight: 700; color: var(--text-accent); margin-bottom: 0.6rem;">6. Контакты</h2>
-              <p style="color: #cbd5e1; line-height: 1.65; margin: 0;">
-                По всем вопросам, связанным с Политикой конфиденциальности или работой Сервиса, вы можете обратиться через форму обратной связи на сайте или по электронной почте: <a href="mailto:support@seasonforge.online" style="color: var(--text-accent); text-decoration: underline;">support@seasonforge.online</a>.
-              </p>
-            </section>
+      <main class="maintenance-main">
+        <section class="maintenance-card" aria-labelledby="maintenance-title">
+          <div class="maintenance-card__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="10" y1="15" x2="10" y2="9"/><line x1="14" y1="15" x2="14" y2="9"/></svg>
           </div>
-
-          <!-- ENGLISH VERSION -->
-          <div id="privacy-en" class="privacy-lang-section" style="display: none;">
-            <h1 style="font-size: 1.85rem; font-weight: 800; color: var(--text); margin-top: 0; margin-bottom: 0.5rem; letter-spacing: 0.01em;">Privacy Policy</h1>
-            <p style="color: var(--muted); font-size: 0.85rem; margin-bottom: 2rem;">Last Updated: July 24, 2026</p>
-
-            <section style="margin-bottom: 1.75rem;">
-              <h2 style="font-size: 1.25rem; font-weight: 700; color: var(--text-accent); margin-bottom: 0.6rem;">1. Overview</h2>
-              <p style="color: #cbd5e1; line-height: 1.65; margin: 0;">
-                This Privacy Policy outlines how <strong>SeasonForge</strong> (<a href="https://seasonforge.online" style="color: var(--text-accent); text-decoration: underline;">seasonforge.online</a>) and the SeasonForge application (collectively, the "Service") collect, use, and safeguard user information.
-              </p>
-            </section>
-
-            <section style="margin-bottom: 1.75rem;">
-              <h2 style="font-size: 1.25rem; font-weight: 700; color: var(--text-accent); margin-bottom: 0.6rem;">2. Information We Collect</h2>
-              <p style="color: #cbd5e1; line-height: 1.65; margin-bottom: 0.75rem;">
-                We prioritize user privacy and do not require account registration:
-              </p>
-              <ul style="color: #cbd5e1; line-height: 1.65; padding-left: 1.25rem; margin: 0;">
-                <li style="margin-bottom: 0.5rem;"><strong style="color: var(--text);">Local Preferences:</strong> Your language choice (RU/EN) and selected games are stored locally on your device (via browser <code>localStorage</code> or local app storage).</li>
-                <li style="margin-bottom: 0.5rem;"><strong style="color: var(--text);">Feedback Data:</strong> When submitting feedback, we collect your message content, request category, device/browser parameters, and optional email address (if provided for response).</li>
-                <li style="margin-bottom: 0.5rem;"><strong style="color: var(--text);">Anonymous Analytics:</strong> We use Google Analytics to monitor aggregated traffic, page popularity, and application stability. This data contains no personally identifiable information.</li>
-              </ul>
-            </section>
-
-            <section style="margin-bottom: 1.75rem;">
-              <h2 style="font-size: 1.25rem; font-weight: 700; color: var(--text-accent); margin-bottom: 0.6rem;">3. How Information Is Used</h2>
-              <p style="color: #cbd5e1; line-height: 1.65; margin-bottom: 0.75rem;">
-                Collected information is exclusively used to:
-              </p>
-              <ul style="color: #cbd5e1; line-height: 1.65; padding-left: 1.25rem; margin: 0;">
-                <li style="margin-bottom: 0.35rem;">Ensure smooth operation of the service and save your preferences;</li>
-                <li style="margin-bottom: 0.35rem;">Process inquiries and respond to feature requests or bug reports;</li>
-                <li>Analyze system performance and optimize season timer updates.</li>
-              </ul>
-            </section>
-
-            <section style="margin-bottom: 1.75rem;">
-              <h2 style="font-size: 1.25rem; font-weight: 700; color: var(--text-accent); margin-bottom: 0.6rem;">4. Third-Party Sharing</h2>
-              <p style="color: #cbd5e1; line-height: 1.65; margin: 0;">
-                We do not sell, trade, or share user data with third parties. Standard anonymized analytics data is processed by Google Analytics under their privacy policy.
-              </p>
-            </section>
-
-            <section style="margin-bottom: 1.75rem;">
-              <h2 style="font-size: 1.25rem; font-weight: 700; color: var(--text-accent); margin-bottom: 0.6rem;">5. Security &amp; Protection</h2>
-              <p style="color: #cbd5e1; line-height: 1.65; margin: 0;">
-                All connections to the Service are secured via HTTPS (SSL/TLS) encryption. Feedback submissions are stored securely and purged periodically.
-              </p>
-            </section>
-
-            <section style="margin-bottom: 1rem;">
-              <h2 style="font-size: 1.25rem; font-weight: 700; color: var(--text-accent); margin-bottom: 0.6rem;">6. Contact Us</h2>
-              <p style="color: #cbd5e1; line-height: 1.65; margin: 0;">
-                For any questions regarding this Privacy Policy, please submit feedback on the site or email us at: <a href="mailto:support@seasonforge.online" style="color: var(--text-accent); text-decoration: underline;">support@seasonforge.online</a>.
-              </p>
-            </section>
+          <span class="maintenance-card__badge">
+            <span class="maintenance-card__dot" aria-hidden="true"></span>
+            <span id="maintenance-badge-text">Paused</span>
+          </span>
+          <h2 class="maintenance-card__title" id="maintenance-title">SeasonForge is temporarily unavailable</h2>
+          <p class="maintenance-card__desc" id="maintenance-desc">The project is currently on hold and season data is not being updated. Thank you for using SeasonForge.</p>
+          <div class="maintenance-card__actions">
+            <button type="button" class="header-neon-btn feedback-trigger-btn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              <span id="maintenance-feedback-label">Feedback</span>
+            </button>
           </div>
-
-        </article>
+        </section>
       </main>
+
+      <footer class="maintenance-footer">
+        <span class="app-footer__copy">© 2026 SeasonForge</span>
+      </footer>
     </div>
 
-    <footer class="app-footer">
-      <span class="app-footer__copy">© 2026 SeasonForge. ARPG Season Tracker.</span>
-      <div class="app-footer__links">
-        <a href="../" class="app-footer__link">Home</a>
-        <a href="../changelog/" class="app-footer__link">Changelog</a>
-      </div>
-    </footer>
-
-    <script>
-      (function() {
-        const langToggleBtn = document.getElementById('btn-lang-toggle');
-        const langText = document.getElementById('lbl-lang-text');
-        const ruSection = document.getElementById('privacy-ru');
-        const enSection = document.getElementById('privacy-en');
-        const backLabel = document.getElementById('lbl-back-to-tracker');
-        let currentLang = 'ru';
-
-        function setLang(lang) {
-          currentLang = lang;
-          if (lang === 'en') {
-            ruSection.style.display = 'none';
-            enSection.style.display = 'block';
-            if (langText) langText.textContent = 'EN';
-            if (backLabel) backLabel.textContent = 'Back to Tracker';
-            document.documentElement.lang = 'en';
-            try { localStorage.setItem('seasonforge_lang', 'en'); } catch(e){}
-          } else {
-            ruSection.style.display = 'block';
-            enSection.style.display = 'none';
-            if (langText) langText.textContent = 'RU';
-            if (backLabel) backLabel.textContent = 'На главную';
-            document.documentElement.lang = 'ru';
-            try { localStorage.setItem('seasonforge_lang', 'ru'); } catch(e){}
-          }
-        }
-
-        if (langToggleBtn) {
-          langToggleBtn.addEventListener('click', () => {
-            setLang(currentLang === 'ru' ? 'en' : 'ru');
-          });
-        }
-
-        // Detect initial language
-        let defaultLang = 'ru';
-        try {
-          const urlParams = new URLSearchParams(window.location.search);
-          const langParam = urlParams.get('lang');
-          if (langParam === 'en' || langParam === 'ru') {
-            defaultLang = langParam;
-          } else {
-            const saved = localStorage.getItem('seasonforge_lang');
-            if (saved === 'en' || saved === 'ru') {
-              defaultLang = saved;
-            } else if (navigator.language && !navigator.language.toLowerCase().startsWith('ru')) {
-              defaultLang = 'en';
-            }
-          }
-        } catch(e){}
-        setLang(defaultLang);
-      })();
-    </script>
+    <div id="toast-root"></div>
+    <div id="modal-root"></div>
+    <script type="module" src="../src/maintenance.js?v=2.3.15"></script>
   </body>
 </html>

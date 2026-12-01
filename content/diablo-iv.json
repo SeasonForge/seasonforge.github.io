@@ -6,37 +6,66 @@
   "links": [
     {
       "category": "Official",
-      "label": { "en": "Official Website", "ru": "Официальный сайт" },
+      "label": {
+        "en": "Official Website",
+        "ru": "Официальный сайт"
+      },
       "url": "https://diablo4.blizzard.com/"
     },
     {
       "category": "Official",
-      "label": { "en": "Patch Notes / News", "ru": "Новости и патчноуты" },
+      "label": {
+        "en": "Patch Notes / News",
+        "ru": "Новости и патчноуты"
+      },
       "url": "https://news.blizzard.com/diablo4"
     },
     {
       "category": "Wiki",
-      "label": { "en": "Maxroll Diablo IV Wiki", "ru": "Вики от Maxroll" },
+      "label": {
+        "en": "Maxroll Diablo IV Wiki",
+        "ru": "Вики от Maxroll"
+      },
       "url": "https://maxroll.gg/d4"
     },
     {
       "category": "Tools",
-      "label": { "en": "D4 Builds Planner", "ru": "Конструктор билдов D4" },
+      "label": {
+        "en": "D4 Builds Planner",
+        "ru": "Конструктор билдов D4"
+      },
       "url": "https://d4builds.gg/"
     },
     {
+      "category": "Tools",
+      "label": {
+        "en": "Boss Loot Tables",
+        "ru": "Таблицы лута боссов"
+      },
+      "url": "./boss-loot/"
+    },
+    {
       "category": "Community",
-      "label": { "en": "Official Discord", "ru": "Официальный Discord" },
+      "label": {
+        "en": "Official Discord",
+        "ru": "Официальный Discord"
+      },
       "url": "https://discord.gg/diablo"
     },
     {
       "category": "Community",
-      "label": { "en": "Reddit Subreddit", "ru": "Сообщество Reddit" },
+      "label": {
+        "en": "Reddit Subreddit",
+        "ru": "Сообщество Reddit"
+      },
       "url": "https://www.reddit.com/r/diablo4/"
     },
     {
       "category": "Official",
-      "label": { "en": "Steam Store Page", "ru": "Страница в Steam" },
+      "label": {
+        "en": "Steam Store Page",
+        "ru": "Страница в Steam"
+      },
       "url": "https://store.steampowered.com/app/2344520/Diablo_IV/"
     }
   ],

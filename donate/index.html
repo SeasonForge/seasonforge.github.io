@@ -54,7 +54,7 @@
     <link rel="alternate" hreflang="en" href="https://seasonforge.online/donate/?lang=en" />
     <link rel="alternate" hreflang="ru" href="https://seasonforge.online/donate/?lang=ru" />
   </head>
-  <body>
+    <body>
     <div id="hero-parallax-bg" class="hero-parallax-bg" aria-hidden="true">
       <img src="../assets/images/hero-parallax/bg.webp" class="hero-parallax__layer hero-parallax__bg" alt="" />
       <img src="../assets/images/hero-parallax/body.webp" class="hero-parallax__layer hero-parallax__body" alt="" />
@@ -62,216 +62,55 @@
       <img src="../assets/images/hero-parallax/eyes.webp" class="hero-parallax__layer hero-parallax__eyes" alt="" />
       <div class="hero-parallax__overlay"></div>
     </div>
-
-    <header class="app-header">
-      <a href="../" class="app-header__logo-block" style="text-decoration: none; color: inherit;">
-        <div class="app-header__icon" style="padding: 0; overflow: hidden; background: transparent; border: none;">
-          <img src="../assets/favicon.png" alt="SeasonForge Icon" style="width: 100%; height: 100%; object-fit: cover; border-radius: inherit;" />
-        </div>
-        <div>
-          <span class="app-header__title">SeasonForge</span>
-          <p class="app-header__subtitle" id="app-header-subtitle">Monitoring current and upcoming seasons of major action RPGs</p>
-        </div>
-      </a>
-      <div class="app-header__right-block">
-        <div class="app-header__tools">
-          <div id="lang-switcher" class="lang-switcher">
-            <button class="header-neon-btn lang-switcher__btn lang-switcher__btn--toggle" id="btn-lang-toggle" title="Switch language">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-              <span id="lbl-lang-text">RU</span>
-            </button>
-          </div>
-          <a href="../" class="header-neon-btn" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.35rem;">
-            <span id="lbl-back-to-tracker">← На главную</span>
+    <div class="maintenance-shell">
+      <header class="maintenance-header">
+        <div class="app-header__logo-block">
+          <a href="/" class="app-header__icon" style="padding: 0; overflow: hidden; background: transparent; border: none; display: block; text-decoration: none;">
+            <img src="../assets/favicon.png" alt="SeasonForge Icon" style="width: 100%; height: 100%; object-fit: cover; border-radius: inherit;" />
+          </a>
+          <a href="/" style="text-decoration: none; color: inherit;">
+            <h1 class="app-header__title">SeasonForge</h1>
           </a>
         </div>
-      </div>
-    </header>
-
-    <div class="donate-page-wrapper">
-      <nav class="breadcrumbs" style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: var(--muted); margin-bottom: 1.25rem;">
-        <a href="../" class="breadcrumbs__link" id="breadcrumbs-home" style="color: var(--text-accent); text-decoration: none;">Главная</a>
-        <span class="breadcrumbs__separator" style="opacity: 0.4;">/</span>
-        <span class="breadcrumbs__current" id="breadcrumbs-current" style="color: var(--text); font-weight: 600;">Поддержать проект</span>
-      </nav>
-
-      <main class="donate-content">
-        <!-- Unified Content Panel -->
-        <div class="donate-panel">
-          <!-- Header block -->
-          <div class="donate-header">
-            <h1 class="donate-title" id="donate-heading">Поддержать SeasonForge</h1>
-            <p class="donate-subtitle" id="donate-subheading">SeasonForge — бесплатный проект. Поддержать разработку можно через сервисы ниже.</p>
-          </div>
-
-          <!-- Payment Methods Grid (2 cols desktop, 1 col mobile) -->
-          <div class="donate-grid">
-            <!-- Card 1: Donatik (Международные карты / Apple Pay / Google Pay) -->
-            <div class="donate-card">
-              <div>
-                <div class="donate-card__header">
-                  <div class="donate-card__icon-box">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
-                  </div>
-                  <div class="donate-card__info">
-                    <h2 class="donate-card__name" id="lbl-donatik-name">Donatik</h2>
-                    <p class="donate-card__desc" id="lbl-donatik-desc">Международные карты, Apple Pay, Google Pay</p>
-                  </div>
-                </div>
-
-                <!-- Badges -->
-                <div class="donate-card__badges" style="margin-top: 1rem;">
-                  <span class="donate-badge" id="badge-donatik-cards">Visa / Mastercard</span>
-                  <span class="donate-badge" id="badge-donatik-apple">Apple Pay</span>
-                  <span class="donate-badge" id="badge-donatik-google">Google Pay</span>
-                </div>
-              </div>
-
-              <a href="https://seasonforge.donatik.io" target="_blank" rel="noopener noreferrer" class="donate-card__btn" id="btn-donatik">
-                <span id="lbl-donatik-btn-text">Переход к оплате</span>
-                <span class="donate-card__btn-icon">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                </span>
-              </a>
-            </div>
-
-            <!-- Card 2: Криптовалюта (Plisio) -->
-            <div class="donate-card">
-              <div>
-                <div class="donate-card__header">
-                  <div class="donate-card__icon-box">
-                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 6v2m0 8v2"/></svg>
-                  </div>
-                  <div class="donate-card__info">
-                    <h2 class="donate-card__name" id="lbl-crypto-name">Криптовалюта</h2>
-                    <p class="donate-card__desc" id="lbl-crypto-desc">USDT, TON, Solana, BNB, LTC, TRX</p>
-                  </div>
-                </div>
-
-                <!-- Badges -->
-                <div class="donate-card__badges" style="margin-top: 1rem;">
-                  <span class="donate-badge" id="badge-crypto-usdt">USDT (TRC20 / BEP20 / TON)</span>
-                  <span class="donate-badge" id="badge-crypto-ton">Toncoin (TON)</span>
-                  <span class="donate-badge" id="badge-crypto-sol">Solana (SOL)</span>
-                  <span class="donate-badge" id="badge-crypto-more">BNB / TRX / LTC / DOGE</span>
-                </div>
-              </div>
-
-              <a href="https://plisio.net/donate/DA_TwEDL" target="_blank" rel="noopener noreferrer" class="donate-card__btn" id="btn-crypto">
-                <span id="lbl-crypto-btn-text">Переход к оплате</span>
-                <span class="donate-card__btn-icon">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                </span>
-              </a>
-            </div>
-          </div>
+        <div class="maintenance-header__tools">
+          <button id="maintenance-lang-btn" class="header-neon-btn lang-switcher__btn lang-switcher__btn--toggle" title="Переключить на русский">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <span>EN</span>
+          </button>
+          <button id="feedback-trigger-btn" class="header-neon-btn feedback-trigger-btn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <span id="lbl-feedback-btn">Feedback</span>
+          </button>
         </div>
+      </header>
+
+      <main class="maintenance-main">
+        <section class="maintenance-card" aria-labelledby="maintenance-title">
+          <div class="maintenance-card__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="10" y1="15" x2="10" y2="9"/><line x1="14" y1="15" x2="14" y2="9"/></svg>
+          </div>
+          <span class="maintenance-card__badge">
+            <span class="maintenance-card__dot" aria-hidden="true"></span>
+            <span id="maintenance-badge-text">Paused</span>
+          </span>
+          <h2 class="maintenance-card__title" id="maintenance-title">SeasonForge is temporarily unavailable</h2>
+          <p class="maintenance-card__desc" id="maintenance-desc">The project is currently on hold and season data is not being updated. Thank you for using SeasonForge.</p>
+          <div class="maintenance-card__actions">
+            <button type="button" class="header-neon-btn feedback-trigger-btn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              <span id="maintenance-feedback-label">Feedback</span>
+            </button>
+          </div>
+        </section>
       </main>
+
+      <footer class="maintenance-footer">
+        <span class="app-footer__copy">© 2026 SeasonForge</span>
+      </footer>
     </div>
 
-    <footer class="app-footer">
-      <span class="app-footer__copy" id="lbl-footer-copy">© 2026 SeasonForge. ARPG Season Tracker.</span>
-      <div class="app-footer__links">
-        <a href="../" class="app-footer__link" id="lbl-footer-home">Главная</a>
-        <a href="../events/" class="app-footer__link" id="lbl-footer-events">События и Drops</a>
-        <a href="../changelog/" class="app-footer__link" id="lbl-footer-changelog">История обновлений</a>
-        <a href="../privacy/" class="app-footer__link" id="lbl-footer-privacy">Политика конфиденциальности</a>
-      </div>
-    </footer>
-
-    <script>
-      (function() {
-        const langToggleBtn = document.getElementById('btn-lang-toggle');
-        const langText = document.getElementById('lbl-lang-text');
-        const backLabel = document.getElementById('lbl-back-to-tracker');
-        const breadcrumbsHome = document.getElementById('breadcrumbs-home');
-        const breadcrumbsCurrent = document.getElementById('breadcrumbs-current');
-        const donateHeading = document.getElementById('donate-heading');
-        const donateSubheading = document.getElementById('donate-subheading');
-        const donatikName = document.getElementById('lbl-donatik-name');
-        const donatikDesc = document.getElementById('lbl-donatik-desc');
-        const cryptoName = document.getElementById('lbl-crypto-name');
-        const cryptoDesc = document.getElementById('lbl-crypto-desc');
-        const donatikBtnText = document.getElementById('lbl-donatik-btn-text');
-        const cryptoBtnText = document.getElementById('lbl-crypto-btn-text');
-        const footerHome = document.getElementById('lbl-footer-home');
-        const footerEvents = document.getElementById('lbl-footer-events');
-        const footerChangelog = document.getElementById('lbl-footer-changelog');
-        const footerPrivacy = document.getElementById('lbl-footer-privacy');
-        const headerSubtitle = document.getElementById('app-header-subtitle');
-
-        let currentLang = 'ru';
-
-        function setLang(lang) {
-          currentLang = lang;
-          if (lang === 'en') {
-            document.documentElement.lang = 'en';
-            document.title = 'Support SeasonForge — SeasonForge';
-            if (langText) langText.textContent = 'EN';
-            if (backLabel) backLabel.textContent = '← Back to Tracker';
-            if (breadcrumbsHome) breadcrumbsHome.textContent = 'Home';
-            if (breadcrumbsCurrent) breadcrumbsCurrent.textContent = 'Support';
-            if (headerSubtitle) headerSubtitle.textContent = 'Monitoring current and upcoming seasons of major action RPGs';
-            if (donateHeading) donateHeading.textContent = 'Support SeasonForge';
-            if (donateSubheading) donateSubheading.textContent = 'SeasonForge is a free project. You can support development via the services below.';
-            if (donatikName) donatikName.textContent = 'Donatik';
-            if (donatikDesc) donatikDesc.textContent = 'International cards, Apple Pay, Google Pay';
-            if (cryptoName) cryptoName.textContent = 'Cryptocurrency';
-            if (cryptoDesc) cryptoDesc.textContent = 'USDT, TON, Solana, BNB, LTC, TRX';
-            if (donatikBtnText) donatikBtnText.textContent = 'Proceed to payment';
-            if (cryptoBtnText) cryptoBtnText.textContent = 'Proceed to payment';
-            if (footerHome) footerHome.textContent = 'Home';
-            if (footerEvents) footerEvents.textContent = 'Events & Drops';
-            if (footerChangelog) footerChangelog.textContent = 'Changelog';
-            if (footerPrivacy) footerPrivacy.textContent = 'Privacy Policy';
-            try { localStorage.setItem('seasonforge_lang', 'en'); } catch(e){}
-          } else {
-            document.documentElement.lang = 'ru';
-            document.title = 'Поддержать проект — SeasonForge';
-            if (langText) langText.textContent = 'RU';
-            if (backLabel) backLabel.textContent = '← На главную';
-            if (breadcrumbsHome) breadcrumbsHome.textContent = 'Главная';
-            if (breadcrumbsCurrent) breadcrumbsCurrent.textContent = 'Поддержать проект';
-            if (headerSubtitle) headerSubtitle.textContent = 'Мониторинг текущих и будущих сезонов главных ARPG';
-            if (donateHeading) donateHeading.textContent = 'Поддержать SeasonForge';
-            if (donateSubheading) donateSubheading.textContent = 'SeasonForge — бесплатный проект. Поддержать разработку можно через сервисы ниже.';
-            if (donatikName) donatikName.textContent = 'Donatik';
-            if (donatikDesc) donatikDesc.textContent = 'Международные карты, Apple Pay, Google Pay';
-            if (cryptoName) cryptoName.textContent = 'Криптовалюта';
-            if (cryptoDesc) cryptoDesc.textContent = 'USDT, TON, Solana, BNB, LTC, TRX';
-            if (donatikBtnText) donatikBtnText.textContent = 'Переход к оплате';
-            if (cryptoBtnText) cryptoBtnText.textContent = 'Переход к оплате';
-            if (footerHome) footerHome.textContent = 'Главная';
-            if (footerEvents) footerEvents.textContent = 'События и Drops';
-            if (footerChangelog) footerChangelog.textContent = 'История обновлений';
-            if (footerPrivacy) footerPrivacy.textContent = 'Политика конфиденциальности';
-            try { localStorage.setItem('seasonforge_lang', 'ru'); } catch(e){}
-          }
-        }
-
-        if (langToggleBtn) {
-          langToggleBtn.addEventListener('click', () => {
-            setLang(currentLang === 'ru' ? 'en' : 'ru');
-          });
-        }
-
-        let defaultLang = 'ru';
-        try {
-          const urlParams = new URLSearchParams(window.location.search);
-          const langParam = urlParams.get('lang');
-          if (langParam === 'en' || langParam === 'ru') {
-            defaultLang = langParam;
-          } else {
-            const saved = localStorage.getItem('seasonforge_lang');
-            if (saved === 'en' || saved === 'ru') {
-              defaultLang = saved;
-            } else if (navigator.language && !navigator.language.toLowerCase().startsWith('ru')) {
-              defaultLang = 'en';
-            }
-          }
-        } catch(e){}
-        setLang(defaultLang);
-      })();
-    </script>
+    <div id="toast-root"></div>
+    <div id="modal-root"></div>
+    <script type="module" src="../src/maintenance.js?v=2.3.15"></script>
   </body>
 </html>

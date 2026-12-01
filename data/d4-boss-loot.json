@@ -1,0 +1,3114 @@
+{
+  "updatedAt": "2026-10-24T14:21:55.721Z",
+  "source": "https://tools.infinitybuilds.gg/en/database/boss-loot-tables",
+  "classes": [
+    {
+      "id": "all",
+      "name": {
+        "en": "All Classes",
+        "ru": "Все классы"
+      }
+    },
+    {
+      "id": "barbarian",
+      "name": {
+        "en": "Barbarian",
+        "ru": "Варвар"
+      }
+    },
+    {
+      "id": "druid",
+      "name": {
+        "en": "Druid",
+        "ru": "Друид"
+      }
+    },
+    {
+      "id": "necromancer",
+      "name": {
+        "en": "Necromancer",
+        "ru": "Некромант"
+      }
+    },
+    {
+      "id": "rogue",
+      "name": {
+        "en": "Rogue",
+        "ru": "Разбойник"
+      }
+    },
+    {
+      "id": "sorcerer",
+      "name": {
+        "en": "Sorcerer",
+        "ru": "Волшебник"
+      }
+    },
+    {
+      "id": "spiritborn",
+      "name": {
+        "en": "Spiritborn",
+        "ru": "Наследник духов"
+      }
+    },
+    {
+      "id": "paladin",
+      "name": {
+        "en": "Paladin",
+        "ru": "Паладин"
+      }
+    },
+    {
+      "id": "warlock",
+      "name": {
+        "en": "Warlock",
+        "ru": "Чернокнижник"
+      }
+    }
+  ],
+  "generalPool": [
+    "Azurewrath",
+    "Banished Lord's Talisman",
+    "Blood-Mad Idol",
+    "Crown of Lucion",
+    "Endurant Faith",
+    "Fists of Fate",
+    "Flickerstep",
+    "Frostburn",
+    "Godslayer Crown",
+    "Locran's Talisman",
+    "Mother's Embrace",
+    "Paingorger's Gauntlets",
+    "Penitent Greaves",
+    "Rakanoth's Wake",
+    "Razorplate",
+    "Rustbitten Dirk",
+    "Shard of Verathiel",
+    "Signet of Pelghain",
+    "Soulbrand",
+    "Tassets of the Dawning Sky",
+    "Temerity",
+    "The Butcher's Cleaver",
+    "Thousand-Eye Reaver",
+    "Thundergod's Blessing",
+    "Tibault's Will",
+    "Wendigo Brand",
+    "Wyrdskin",
+    "X'Fal's Corroded Signet",
+    "Yen's Blessing"
+  ],
+  "mythicPool": [
+    "Andariel's Visage",
+    "Ahavarion, Spear of Lycander",
+    "Doombringer",
+    "El'Druin, Sword of Justice",
+    "Harlequin Crest",
+    "Heir of Perdition",
+    "Melted Heart of Selig",
+    "Nesekem, the Herald",
+    "Ring of Starless Skies",
+    "Shattered Vow",
+    "Shroud of False Death",
+    "The Grandfather",
+    "Tyrael's Might"
+  ],
+  "bosses": [
+    {
+      "id": "echo-of-varshan",
+      "name": {
+        "en": "Echo of Varshan",
+        "ru": "Эхо Варшана"
+      },
+      "element": {
+        "en": "Shadow / Physical",
+        "ru": "Тень / Физический"
+      },
+      "location": {
+        "en": "Malignant Burrow: Tree of Whispers",
+        "ru": "Злокачественное Логово: Древо Шепотов"
+      },
+      "summonMats": {
+        "en": "1× Lair Key",
+        "ru": "1× Ключ Логова"
+      },
+      "trophy": {
+        "en": "Flesh-weld Rod Trophy",
+        "ru": "Трофей Сварного Плоти"
+      },
+      "note": {
+        "en": "",
+        "ru": ""
+      },
+      "drops": {
+        "barbarian": [
+          "100,000 Steps",
+          "Overkill"
+        ],
+        "druid": [
+          "Autumnal Crown",
+          "Greatstaff of the Crone",
+          "Stone of Vehemen"
+        ],
+        "necromancer": [
+          "Hangman's Hand",
+          "The Hand of Naz"
+        ],
+        "paladin": [
+          "Seal of the Second Trumpet",
+          "Wreath of Auric Laurel"
+        ],
+        "rogue": [
+          "Death's Pavane",
+          "Eaglehorn",
+          "Pitfighter's Gull"
+        ],
+        "sorcerer": [
+          "Levin Grasp",
+          "Onyx Soul",
+          "Raiment of the Sea"
+        ],
+        "spiritborn": [
+          "Balazan's Maxtlatl",
+          "Wound Drinker"
+        ],
+        "warlock": [
+          "Ae'grom's Schism",
+          "Seal of the Ophanim",
+          "Thrice-Woven Nightmare",
+          "Shard of Verathiel"
+        ]
+      }
+    },
+    {
+      "id": "grigoire-the-galvanic-saint",
+      "name": {
+        "en": "Grigoire, The Galvanic Saint",
+        "ru": "Григуар, Гальванический Святой"
+      },
+      "element": {
+        "en": "Lightning",
+        "ru": "Молния"
+      },
+      "location": {
+        "en": "Hall of the Penitent: Dry Steppes",
+        "ru": "Зал Кающихся: Сухие степи"
+      },
+      "summonMats": {
+        "en": "1× Lair Key",
+        "ru": "1× Ключ Логова"
+      },
+      "trophy": {
+        "en": "Galvanic Rod Trophy",
+        "ru": "Трофей Гальванического Посоха"
+      },
+      "note": {
+        "en": "",
+        "ru": ""
+      },
+      "drops": {
+        "barbarian": [
+          "Gohr's Devastating Grips",
+          "Might of Qual-Kehk"
+        ],
+        "druid": [
+          "Hunter's Zenith",
+          "The Basilisk",
+          "Will of Stone"
+        ],
+        "necromancer": [
+          "Deathgrip",
+          "The Mortacrux"
+        ],
+        "paladin": [
+          "Bastion of Sir Matthias",
+          "Sunbrand"
+        ],
+        "rogue": [
+          "Desperate March",
+          "The Maestro"
+        ],
+        "sorcerer": [
+          "Strike of Stormhorn",
+          "The Oculus",
+          "Vision of the Firestorm"
+        ],
+        "spiritborn": [
+          "Peacemonger's Signet",
+          "Sunstained War-Crozier"
+        ],
+        "warlock": [
+          "Cage of Madness",
+          "Hands of the Worldbreaker",
+          "Seed of Horazon",
+          "Sire of Sin",
+          "Paingorger's Gauntlets"
+        ]
+      }
+    },
+    {
+      "id": "the-beast-in-the-ice",
+      "name": {
+        "en": "The Beast in the Ice",
+        "ru": "Зверь во Льду"
+      },
+      "element": {
+        "en": "Cold",
+        "ru": "Холод"
+      },
+      "location": {
+        "en": "Glacial Fissure: Fractured Peaks",
+        "ru": "Ледяная Трещина: Расколотые Вершины"
+      },
+      "summonMats": {
+        "en": "1× Lair Key",
+        "ru": "1× Ключ Логова"
+      },
+      "trophy": {
+        "en": "Frozen Rod Trophy",
+        "ru": "Трофей Замороженного Посоха"
+      },
+      "note": {
+        "en": "",
+        "ru": ""
+      },
+      "drops": {
+        "barbarian": [
+          "Ring of the Ravenous",
+          "The Relentless Heart"
+        ],
+        "druid": [
+          "Accord of the Wilds",
+          "Airidah's Inexorable Will",
+          "Malefic Crescent"
+        ],
+        "necromancer": [
+          "Deathless Visage",
+          "Howl from Below"
+        ],
+        "paladin": [
+          "Light's Rebuke",
+          "Sanctis of Kethamar"
+        ],
+        "rogue": [
+          "Orphan Maker",
+          "Saboteur's Signet"
+        ],
+        "sorcerer": [
+          "Gift of Frost",
+          "Starfall Coronet",
+          "Vox Omnium"
+        ],
+        "spiritborn": [
+          "Protection of the Prime",
+          "Scorn of the Earth"
+        ],
+        "warlock": [
+          "Hellhound's Sabatons",
+          "Kabraxis' Will",
+          "The Eightfold Idol",
+          "Signet of Pelghain"
+        ]
+      }
+    },
+    {
+      "id": "lord-zir",
+      "name": {
+        "en": "Lord Zir",
+        "ru": "Лорд Зир"
+      },
+      "element": {
+        "en": "Shadow",
+        "ru": "Тень"
+      },
+      "location": {
+        "en": "Darkened Way: Fractured Peaks",
+        "ru": "Тёмный Путь: Расколотые Вершины"
+      },
+      "summonMats": {
+        "en": "1× Lair Key",
+        "ru": "1× Ключ Логова"
+      },
+      "trophy": {
+        "en": "Bloody Rod Trophy",
+        "ru": "Трофей Кровавого Посоха"
+      },
+      "note": {
+        "en": "",
+        "ru": ""
+      },
+      "drops": {
+        "barbarian": [
+          "Fields of Crimson",
+          "Twin Strikes"
+        ],
+        "druid": [
+          "Gathlen's Birthright",
+          "Unsung Ascetic's Wraps",
+          "Waxing Gibbous"
+        ],
+        "necromancer": [
+          "Cruor's Embrace",
+          "Sanguivor, Blade of Zir"
+        ],
+        "paladin": [
+          "Judgment of Auriel",
+          "Judicant's Glaivehelm"
+        ],
+        "rogue": [
+          "Shroud of Khanduras",
+          "Skyhunter",
+          "The Umbracrux"
+        ],
+        "sorcerer": [
+          "Fang of the Vipermagi",
+          "Rimeblood",
+          "Staff of Lam Esen"
+        ],
+        "spiritborn": [
+          "Ring of the Midday Hunt",
+          "Ring of Writhing Moon"
+        ],
+        "warlock": [
+          "Dirge of Odium",
+          "Elegy",
+          "Fleshwrit Carapace",
+          "X'Fal's Corroded Signet"
+        ]
+      }
+    },
+    {
+      "id": "urivar",
+      "name": {
+        "en": "Urivar",
+        "ru": "Уривар"
+      },
+      "element": {
+        "en": "Physical",
+        "ru": "Физический"
+      },
+      "location": {
+        "en": "Maulwood: Scosglen",
+        "ru": "Молотово: Скоглен"
+      },
+      "summonMats": {
+        "en": "1× Lair Key",
+        "ru": "1× Ключ Логова"
+      },
+      "trophy": {
+        "en": "",
+        "ru": ""
+      },
+      "note": {
+        "en": "",
+        "ru": ""
+      },
+      "drops": {
+        "barbarian": [
+          "Mantle of Mountain's Fury",
+          "Unbroken Chain"
+        ],
+        "druid": [
+          "Dark Howl",
+          "Dolmen Stone",
+          "Kilt of Blackwing"
+        ],
+        "necromancer": [
+          "Gospel of the Devotee",
+          "Will of Rathma"
+        ],
+        "paladin": [
+          "Cathedral's Song",
+          "Herald's Morningstar"
+        ],
+        "rogue": [
+          "Cassia's Grace",
+          "Windforce",
+          "Writhing Band of Trickery"
+        ],
+        "sorcerer": [
+          "Flamescar",
+          "Iceheart Brais",
+          "Molten Band"
+        ],
+        "spiritborn": [
+          "Band of First Breath",
+          "Sunbird's Gorget"
+        ],
+        "warlock": [
+          "Cowl of Malefic Torment",
+          "Infernal Homunculus",
+          "The Blade of Sight Aflame",
+          "Yen's Blessing"
+        ]
+      }
+    },
+    {
+      "id": "duriel-king-of-maggots",
+      "name": {
+        "en": "Duriel, King of Maggots",
+        "ru": "Дуриэль, Король Магготов"
+      },
+      "element": {
+        "en": "Poison / Physical",
+        "ru": "Яд / Физический"
+      },
+      "location": {
+        "en": "Gaping Crevasse: Kehjistan",
+        "ru": "Зияющая Трещина: Кеджистан"
+      },
+      "summonMats": {
+        "en": "1× Greater Lair Key",
+        "ru": "1× Великий ключ логова"
+      },
+      "trophy": {
+        "en": "Maggot Rod Trophy",
+        "ru": "Трофей Посоха Маггота"
+      },
+      "note": {
+        "en": "",
+        "ru": ""
+      },
+      "drops": {
+        "barbarian": [
+          "Dark Stalker's Medallion",
+          "Rage of Harrogath",
+          "Sabre of Tsasgal"
+        ],
+        "druid": [
+          "Fractured Runestone",
+          "Greenwalker's Oath",
+          "Mark of the Old Wolf"
+        ],
+        "necromancer": [
+          "Mutilator Plate",
+          "Path of Trag'Oul",
+          "The Undercrown"
+        ],
+        "paladin": [
+          "Supplication",
+          "Ward of the White Dove"
+        ],
+        "rogue": [
+          "Bands of Ichorous Rose",
+          "Condemnation",
+          "Sea Lord's Fine Gloves"
+        ],
+        "sorcerer": [
+          "Blue Rose",
+          "Galvanic Azurite",
+          "Staff of Endless Rage"
+        ],
+        "spiritborn": [
+          "Widow's Web",
+          "Wushe Nak Pa"
+        ],
+        "warlock": [
+          "Gauntlets of Sheol",
+          "Morlu Fleshward",
+          "Rictus of Terror",
+          "Scourge of Duriel",
+          "Razorplate"
+        ]
+      }
+    },
+    {
+      "id": "andariel",
+      "name": {
+        "en": "Andariel",
+        "ru": "Андариэль"
+      },
+      "element": {
+        "en": "Fire / Poison",
+        "ru": "Огонь / Яд"
+      },
+      "location": {
+        "en": "Hanged Man's Hall: Kehjistan",
+        "ru": "Зал Повешенного: Кеджистан"
+      },
+      "summonMats": {
+        "en": "1× Greater Lair Key",
+        "ru": "1× Великий ключ логова"
+      },
+      "trophy": {
+        "en": "Maiden of Anguish Rod Trophy",
+        "ru": "Трофей Посоха Девы Страданий"
+      },
+      "note": {
+        "en": "",
+        "ru": ""
+      },
+      "drops": {
+        "barbarian": [
+          "Ancients' Oath",
+          "Emblem of Staalbreak",
+          "Hellhammer"
+        ],
+        "druid": [
+          "Greenwalker's Signet",
+          "Insatiable Fury",
+          "Storm's Companion"
+        ],
+        "necromancer": [
+          "Ebonpiercer",
+          "Kessime's Legacy",
+          "Lidless Wall"
+        ],
+        "paladin": [
+          "Argent Veil",
+          "Dawnfire"
+        ],
+        "rogue": [
+          "Assassin's Stride",
+          "Beastfall Boots",
+          "Deathmask of Nirmitruq"
+        ],
+        "sorcerer": [
+          "Drognan's Anguish",
+          "Esadora's Overflowing Cameo",
+          "Orsivane"
+        ],
+        "spiritborn": [
+          "Craze of the Dead God",
+          "Jacinth Shell"
+        ],
+        "warlock": [
+          "Anathema of the Primes",
+          "Dirge of Odium",
+          "Night Terror",
+          "Scepter of the Three",
+          "Godslayer Crown"
+        ]
+      }
+    },
+    {
+      "id": "harbinger-of-hatred",
+      "name": {
+        "en": "Harbinger of Hatred",
+        "ru": "Вестник Ненависти"
+      },
+      "element": {
+        "en": "Hatred",
+        "ru": "Ненависть"
+      },
+      "location": {
+        "en": "Realm of Hatred",
+        "ru": "Царство Ненависти"
+      },
+      "summonMats": {
+        "en": "1× Greater Lair Key",
+        "ru": "1× Великий ключ логова"
+      },
+      "trophy": {
+        "en": "",
+        "ru": ""
+      },
+      "note": {
+        "en": "",
+        "ru": ""
+      },
+      "drops": {
+        "barbarian": [
+          "Bane of Ahjad-Den",
+          "Nomad's Longing Heart",
+          "Ugly Bastard Helm"
+        ],
+        "druid": [
+          "Fleshrender",
+          "Ifeh's Dire Totem",
+          "Might of the Ursine"
+        ],
+        "necromancer": [
+          "Blood Wake",
+          "Pact of Bone",
+          "The Gloom Ward"
+        ],
+        "paladin": [
+          "Gate of the Red Dawn",
+          "Mantle of the Grey"
+        ],
+        "rogue": [
+          "Etna's Lost Dagger",
+          "Scoundrel's Leathers",
+          "Shrouded Gift"
+        ],
+        "sorcerer": [
+          "Flameweaver",
+          "Sidhe Bindings",
+          "Tal Rasha's Iridescent Loop"
+        ],
+        "spiritborn": [
+          "Protean Heart",
+          "Sepazontec"
+        ],
+        "warlock": [
+          "Bridle of Tor'Baalos",
+          "Spine of Tathamet",
+          "The Fecund Seal",
+          "Temerity"
+        ]
+      }
+    },
+    {
+      "id": "the-butcher",
+      "name": {
+        "en": "The Butcher",
+        "ru": "Мясник"
+      },
+      "element": {
+        "en": "Fire / Physical",
+        "ru": "Огонь / Физический"
+      },
+      "location": {
+        "en": "Gea Kul: Kehjistan",
+        "ru": "Gea Kul: Кеджистан"
+      },
+      "summonMats": {
+        "en": "1× Greater Lair Key",
+        "ru": "1× Великий ключ логова"
+      },
+      "trophy": {
+        "en": "",
+        "ru": ""
+      },
+      "note": {
+        "en": "",
+        "ru": ""
+      },
+      "drops": {
+        "barbarian": [
+          "Chainscourged Mail",
+          "Ramaladni's Magnum Opus",
+          "Ring of Red Furor"
+        ],
+        "druid": [
+          "Fury of the Wilds",
+          "Heart of Azgar",
+          "Purified Lightbringer"
+        ],
+        "necromancer": [
+          "Mace of King Leoric",
+          "Red Blessing",
+          "Vengeful Sinew"
+        ],
+        "paladin": [
+          "March of the Stalwart Soul",
+          "Red Sermon"
+        ],
+        "rogue": [
+          "Cowl of the Nameless",
+          "Fist of the Iron Rose",
+          "Scoundrel's Kiss"
+        ],
+        "sorcerer": [
+          "Emberfury",
+          "Shanar's Resonance",
+          "Staff of Zerae"
+        ],
+        "spiritborn": [
+          "Hesha e Kesungi",
+          "Path of the Emissary"
+        ],
+        "warlock": [
+          "Hellbrand Signet",
+          "Lurid Pact",
+          "Moloch's Beating Flame",
+          "Nails of the Gore-Crowned",
+          "The Butcher's Cleaver"
+        ]
+      }
+    },
+    {
+      "id": "astaroth",
+      "name": {
+        "en": "Astaroth",
+        "ru": "Астарот"
+      },
+      "element": {
+        "en": "Fire / Shadow",
+        "ru": "Огонь / Тень"
+      },
+      "location": {
+        "en": "Pit of Artificers",
+        "ru": "Яма Искусителей"
+      },
+      "summonMats": {
+        "en": "1× Escalation Sigil",
+        "ru": "1× сигил эскалации"
+      },
+      "trophy": {
+        "en": "",
+        "ru": ""
+      },
+      "note": {
+        "en": "Belial also pulls from the Astaroth loot pool. Astaroth's uniques can drop on any Belial summon.",
+        "ru": "Белиал также берёт из пула лута Астарота. Уникальные предметы Астарота могут выпасть при любом призыве Белиала."
+      },
+      "drops": {
+        "barbarian": [
+          "Battle Trance",
+          "Hooves of the Mountain God",
+          "The Third Blade"
+        ],
+        "druid": [
+          "Dirge of Airidah",
+          "Mad Wolf's Glee",
+          "Wildheart Hunger"
+        ],
+        "necromancer": [
+          "Blood Moon Breeches",
+          "Bloodless Scream",
+          "Ring of the Sacrilegious Soul"
+        ],
+        "paladin": [
+          "Griswold's Opus",
+          "Herald of Zakarum"
+        ],
+        "rogue": [
+          "Asheara's Khanjar",
+          "Eyes in the Dark",
+          "Gladiator's Triumph"
+        ],
+        "sorcerer": [
+          "Esu's Heirloom",
+          "Fractured Winterglass",
+          "Hail of Verglas"
+        ],
+        "spiritborn": [
+          "Echo of Kwatli",
+          "Ring of the Midnight Sun",
+          "Rod of Kepeleke"
+        ],
+        "warlock": [
+          "Bindings of Attrition",
+          "Footfalls of the Waning World",
+          "Hecaton Chasm",
+          "Litany of Sable",
+          "Crown of Lucion"
+        ]
+      }
+    },
+    {
+      "id": "bartuc",
+      "name": {
+        "en": "Bartuc",
+        "ru": "Бартук"
+      },
+      "element": {
+        "en": "Physical / Hatred",
+        "ru": "Физический / Ненависть"
+      },
+      "location": {
+        "en": "Pit of Artificers",
+        "ru": "Яма Искусников"
+      },
+      "summonMats": {
+        "en": "1× Infernal Hordes Compass",
+        "ru": "1× компас Адских полчищ"
+      },
+      "trophy": {
+        "en": "",
+        "ru": ""
+      },
+      "note": {
+        "en": "Belial also pulls from the Bartuc loot pool. Bartuc's uniques can drop on any Belial summon.",
+        "ru": "Белиал также берёт из пула лута Бартука. Уникальные предметы Бартука могут выпасть при любом призыве Белиала."
+      },
+      "drops": {
+        "barbarian": [
+          "Arreat's Bearing",
+          "The Open Eye of Gorgorra",
+          "Tuskhelm of Joritz the Mighty"
+        ],
+        "druid": [
+          "Earthbreaker",
+          "Khamsin Steppewalkers",
+          "Mjölnic Ryng"
+        ],
+        "necromancer": [
+          "Gravewalker's Hand",
+          "Omen of Pain",
+          "The Unmaker"
+        ],
+        "paladin": [
+          "Arcadia",
+          "Sundered Night"
+        ],
+        "rogue": [
+          "Grasp of Shadow",
+          "Misericorde",
+          "Word of Hakan"
+        ],
+        "sorcerer": [
+          "Axial Conduit",
+          "Ophidian Iris",
+          "Raiment of the Infinite"
+        ],
+        "spiritborn": [
+          "Harmony of Ebewaka",
+          "Loyalty's Mantle"
+        ],
+        "warlock": [
+          "Eye of Baal",
+          "Hand of Apotheosis",
+          "Sashes of the Wretched",
+          "The Hemat Stone",
+          "Azurewrath"
+        ]
+      }
+    },
+    {
+      "id": "belial-lord-of-lies",
+      "name": {
+        "en": "Belial, Lord of Lies",
+        "ru": "Белиал, Властелин Лжи"
+      },
+      "element": {
+        "en": "Shadow / Hatred",
+        "ru": "Тень / Ненависть"
+      },
+      "location": {
+        "en": "Realm of Hatred",
+        "ru": "Царство Ненависти"
+      },
+      "summonMats": {
+        "en": "2× Betrayer's Husk",
+        "ru": "2× оболочка предателя"
+      },
+      "trophy": {
+        "en": "",
+        "ru": ""
+      },
+      "note": {
+        "en": "Belial also pulls from the Astaroth and Bartuc loot pools. Uniques from those bosses can drop on any Belial summon.",
+        "ru": "Белиал также берёт из пулов лута Астарота и Бартука. Уникальные предметы от этих боссов可以在任何召唤贝尔ial时掉落。"
+      },
+      "drops": {}
+    }
+  ],
+  "items": {
+    "Andariel's Visage": {
+      "name": {
+        "en": "Andariel's Visage",
+        "ru": "Лик Андариэль"
+      },
+      "rarity": "mythic",
+      "classes": "All"
+    },
+    "Ahavarion, Spear of Lycander": {
+      "name": {
+        "en": "Ahavarion, Spear of Lycander",
+        "ru": "Ахаварион, Копье Ликандер"
+      },
+      "rarity": "mythic",
+      "classes": "Druid, Sorcerer"
+    },
+    "Doombringer": {
+      "name": {
+        "en": "Doombringer",
+        "ru": "Вестник рока"
+      },
+      "rarity": "mythic",
+      "classes": "All except Spiritborn"
+    },
+    "El'Druin, Sword of Justice": {
+      "name": {
+        "en": "El'Druin, Sword of Justice",
+        "ru": "El'Druin, Sword of Justice"
+      },
+      "rarity": "mythic",
+      "classes": "All except Spiritborn"
+    },
+    "Harlequin Crest": {
+      "name": {
+        "en": "Harlequin Crest",
+        "ru": "Шлем Арлекина (Шако)"
+      },
+      "rarity": "mythic",
+      "classes": "All"
+    },
+    "Heir of Perdition": {
+      "name": {
+        "en": "Heir of Perdition",
+        "ru": "Наследник погибели"
+      },
+      "rarity": "mythic",
+      "classes": "All"
+    },
+    "Melted Heart of Selig": {
+      "name": {
+        "en": "Melted Heart of Selig",
+        "ru": "Расплавленное сердце Селига"
+      },
+      "rarity": "mythic",
+      "classes": "All"
+    },
+    "Nesekem, the Herald": {
+      "name": {
+        "en": "Nesekem, the Herald",
+        "ru": "Nesekem, the Herald"
+      },
+      "rarity": "mythic",
+      "classes": "Spiritborn"
+    },
+    "Ring of Starless Skies": {
+      "name": {
+        "en": "Ring of Starless Skies",
+        "ru": "Кольцо звездной выси"
+      },
+      "rarity": "mythic",
+      "classes": "All"
+    },
+    "Shattered Vow": {
+      "name": {
+        "en": "Shattered Vow",
+        "ru": "Shattered Vow"
+      },
+      "rarity": "mythic",
+      "classes": "Barbarian, Druid, Spiritborn"
+    },
+    "Shroud of False Death": {
+      "name": {
+        "en": "Shroud of False Death",
+        "ru": "Саван ложной смерти"
+      },
+      "rarity": "mythic",
+      "classes": "All"
+    },
+    "The Grandfather": {
+      "name": {
+        "en": "The Grandfather",
+        "ru": "Дедушка (The Grandfather)"
+      },
+      "rarity": "mythic",
+      "classes": "Barbarian, Necromancer, Paladin, Warlock"
+    },
+    "Tyrael's Might": {
+      "name": {
+        "en": "Tyrael's Might",
+        "ru": "Мощь Тираэля"
+      },
+      "rarity": "mythic",
+      "classes": "All"
+    },
+    "Azurewrath": {
+      "name": {
+        "en": "Azurewrath",
+        "ru": "Лазурный ярость"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Banished Lord's Talisman": {
+      "name": {
+        "en": "Banished Lord's Talisman",
+        "ru": "Талисман изгнанного лорда"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Blood-Mad Idol": {
+      "name": {
+        "en": "Blood-Mad Idol",
+        "ru": "Идол безумия крови"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Crown of Lucion": {
+      "name": {
+        "en": "Crown of Lucion",
+        "ru": "Корона Луциона"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Endurant Faith": {
+      "name": {
+        "en": "Endurant Faith",
+        "ru": "Стойкая вера"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Fists of Fate": {
+      "name": {
+        "en": "Fists of Fate",
+        "ru": "Кулаки судьбы"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Flickerstep": {
+      "name": {
+        "en": "Flickerstep",
+        "ru": "Мерцающий шаг"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Frostburn": {
+      "name": {
+        "en": "Frostburn",
+        "ru": "Морозные ожоги"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Godslayer Crown": {
+      "name": {
+        "en": "Godslayer Crown",
+        "ru": "Корона Богоубийцы"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Locran's Talisman": {
+      "name": {
+        "en": "Locran's Talisman",
+        "ru": "Талисман Локрана"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Mother's Embrace": {
+      "name": {
+        "en": "Mother's Embrace",
+        "ru": "Объятия Матери"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Paingorger's Gauntlets": {
+      "name": {
+        "en": "Paingorger's Gauntlets",
+        "ru": "Рукавицы терзателя"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Penitent Greaves": {
+      "name": {
+        "en": "Penitent Greaves",
+        "ru": "Поножи кающегося"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Rakanoth's Wake": {
+      "name": {
+        "en": "Rakanoth's Wake",
+        "ru": "След Раканота"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Razorplate": {
+      "name": {
+        "en": "Razorplate",
+        "ru": "Бронепластина"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Rustbitten Dirk": {
+      "name": {
+        "en": "Rustbitten Dirk",
+        "ru": "Rustbitten Dirk"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Shard of Verathiel": {
+      "name": {
+        "en": "Shard of Verathiel",
+        "ru": "Осколок Вератиэль"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Signet of Pelghain": {
+      "name": {
+        "en": "Signet of Pelghain",
+        "ru": "Signet of Pelghain"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Soulbrand": {
+      "name": {
+        "en": "Soulbrand",
+        "ru": "Клеймо души"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Tassets of the Dawning Sky": {
+      "name": {
+        "en": "Tassets of the Dawning Sky",
+        "ru": "Набедренники рассветного неба"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Temerity": {
+      "name": {
+        "en": "Temerity",
+        "ru": "Дерзость (Temerity)"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "The Butcher's Cleaver": {
+      "name": {
+        "en": "The Butcher's Cleaver",
+        "ru": "Тесак Мясника"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Thousand-Eye Reaver": {
+      "name": {
+        "en": "Thousand-Eye Reaver",
+        "ru": "Thousand-Eye Reaver"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Thundergod's Blessing": {
+      "name": {
+        "en": "Thundergod's Blessing",
+        "ru": "Thundergod's Blessing"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Tibault's Will": {
+      "name": {
+        "en": "Tibault's Will",
+        "ru": "Воля Тибо"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Wendigo Brand": {
+      "name": {
+        "en": "Wendigo Brand",
+        "ru": "Wendigo Brand"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Wyrdskin": {
+      "name": {
+        "en": "Wyrdskin",
+        "ru": "Wyrdskin"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "X'Fal's Corroded Signet": {
+      "name": {
+        "en": "X'Fal's Corroded Signet",
+        "ru": "Разъеденный перстень Икс'Фала"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "Yen's Blessing": {
+      "name": {
+        "en": "Yen's Blessing",
+        "ru": "Благословение Йен"
+      },
+      "rarity": "unique",
+      "classes": "All"
+    },
+    "100,000 Steps": {
+      "name": {
+        "en": "100,000 Steps",
+        "ru": "100,000 Steps"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Overkill": {
+      "name": {
+        "en": "Overkill",
+        "ru": "Overkill"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Autumnal Crown": {
+      "name": {
+        "en": "Autumnal Crown",
+        "ru": "Autumnal Crown"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Greatstaff of the Crone": {
+      "name": {
+        "en": "Greatstaff of the Crone",
+        "ru": "Greatstaff of the Crone"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Stone of Vehemen": {
+      "name": {
+        "en": "Stone of Vehemen",
+        "ru": "Stone of Vehemen"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Hangman's Hand": {
+      "name": {
+        "en": "Hangman's Hand",
+        "ru": "Hangman's Hand"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "The Hand of Naz": {
+      "name": {
+        "en": "The Hand of Naz",
+        "ru": "The Hand of Naz"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "Seal of the Second Trumpet": {
+      "name": {
+        "en": "Seal of the Second Trumpet",
+        "ru": "Seal of the Second Trumpet"
+      },
+      "rarity": "unique",
+      "classes": "paladin"
+    },
+    "Wreath of Auric Laurel": {
+      "name": {
+        "en": "Wreath of Auric Laurel",
+        "ru": "Wreath of Auric Laurel"
+      },
+      "rarity": "unique",
+      "classes": "paladin"
+    },
+    "Death's Pavane": {
+      "name": {
+        "en": "Death's Pavane",
+        "ru": "Death's Pavane"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Eaglehorn": {
+      "name": {
+        "en": "Eaglehorn",
+        "ru": "Eaglehorn"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Pitfighter's Gull": {
+      "name": {
+        "en": "Pitfighter's Gull",
+        "ru": "Pitfighter's Gull"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Levin Grasp": {
+      "name": {
+        "en": "Levin Grasp",
+        "ru": "Levin Grasp"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Onyx Soul": {
+      "name": {
+        "en": "Onyx Soul",
+        "ru": "Onyx Soul"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Raiment of the Sea": {
+      "name": {
+        "en": "Raiment of the Sea",
+        "ru": "Raiment of the Sea"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Balazan's Maxtlatl": {
+      "name": {
+        "en": "Balazan's Maxtlatl",
+        "ru": "Balazan's Maxtlatl"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Wound Drinker": {
+      "name": {
+        "en": "Wound Drinker",
+        "ru": "Wound Drinker"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Ae'grom's Schism": {
+      "name": {
+        "en": "Ae'grom's Schism",
+        "ru": "Ae'grom's Schism"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Seal of the Ophanim": {
+      "name": {
+        "en": "Seal of the Ophanim",
+        "ru": "Seal of the Ophanim"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Thrice-Woven Nightmare": {
+      "name": {
+        "en": "Thrice-Woven Nightmare",
+        "ru": "Thrice-Woven Nightmare"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Gohr's Devastating Grips": {
+      "name": {
+        "en": "Gohr's Devastating Grips",
+        "ru": "Gohr's Devastating Grips"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Might of Qual-Kehk": {
+      "name": {
+        "en": "Might of Qual-Kehk",
+        "ru": "Might of Qual-Kehk"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Hunter's Zenith": {
+      "name": {
+        "en": "Hunter's Zenith",
+        "ru": "Hunter's Zenith"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "The Basilisk": {
+      "name": {
+        "en": "The Basilisk",
+        "ru": "The Basilisk"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Will of Stone": {
+      "name": {
+        "en": "Will of Stone",
+        "ru": "Will of Stone"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Deathgrip": {
+      "name": {
+        "en": "Deathgrip",
+        "ru": "Deathgrip"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "The Mortacrux": {
+      "name": {
+        "en": "The Mortacrux",
+        "ru": "The Mortacrux"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "Bastion of Sir Matthias": {
+      "name": {
+        "en": "Bastion of Sir Matthias",
+        "ru": "Bastion of Sir Matthias"
+      },
+      "rarity": "unique",
+      "classes": "paladin"
+    },
+    "Sunbrand": {
+      "name": {
+        "en": "Sunbrand",
+        "ru": "Sunbrand"
+      },
+      "rarity": "unique",
+      "classes": "paladin"
+    },
+    "Desperate March": {
+      "name": {
+        "en": "Desperate March",
+        "ru": "Desperate March"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "The Maestro": {
+      "name": {
+        "en": "The Maestro",
+        "ru": "The Maestro"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Strike of Stormhorn": {
+      "name": {
+        "en": "Strike of Stormhorn",
+        "ru": "Strike of Stormhorn"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "The Oculus": {
+      "name": {
+        "en": "The Oculus",
+        "ru": "The Oculus"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Vision of the Firestorm": {
+      "name": {
+        "en": "Vision of the Firestorm",
+        "ru": "Vision of the Firestorm"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Peacemonger's Signet": {
+      "name": {
+        "en": "Peacemonger's Signet",
+        "ru": "Peacemonger's Signet"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Sunstained War-Crozier": {
+      "name": {
+        "en": "Sunstained War-Crozier",
+        "ru": "Sunstained War-Crozier"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Cage of Madness": {
+      "name": {
+        "en": "Cage of Madness",
+        "ru": "Cage of Madness"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Hands of the Worldbreaker": {
+      "name": {
+        "en": "Hands of the Worldbreaker",
+        "ru": "Hands of the Worldbreaker"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Seed of Horazon": {
+      "name": {
+        "en": "Seed of Horazon",
+        "ru": "Seed of Horazon"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Sire of Sin": {
+      "name": {
+        "en": "Sire of Sin",
+        "ru": "Sire of Sin"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Ring of the Ravenous": {
+      "name": {
+        "en": "Ring of the Ravenous",
+        "ru": "Ring of the Ravenous"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "The Relentless Heart": {
+      "name": {
+        "en": "The Relentless Heart",
+        "ru": "The Relentless Heart"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Accord of the Wilds": {
+      "name": {
+        "en": "Accord of the Wilds",
+        "ru": "Accord of the Wilds"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Airidah's Inexorable Will": {
+      "name": {
+        "en": "Airidah's Inexorable Will",
+        "ru": "Airidah's Inexorable Will"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Malefic Crescent": {
+      "name": {
+        "en": "Malefic Crescent",
+        "ru": "Malefic Crescent"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Deathless Visage": {
+      "name": {
+        "en": "Deathless Visage",
+        "ru": "Deathless Visage"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "Howl from Below": {
+      "name": {
+        "en": "Howl from Below",
+        "ru": "Howl from Below"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "Light's Rebuke": {
+      "name": {
+        "en": "Light's Rebuke",
+        "ru": "Light's Rebuke"
+      },
+      "rarity": "unique",
+      "classes": "paladin"
+    },
+    "Sanctis of Kethamar": {
+      "name": {
+        "en": "Sanctis of Kethamar",
+        "ru": "Sanctis of Kethamar"
+      },
+      "rarity": "unique",
+      "classes": "paladin"
+    },
+    "Orphan Maker": {
+      "name": {
+        "en": "Orphan Maker",
+        "ru": "Orphan Maker"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Saboteur's Signet": {
+      "name": {
+        "en": "Saboteur's Signet",
+        "ru": "Saboteur's Signet"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Gift of Frost": {
+      "name": {
+        "en": "Gift of Frost",
+        "ru": "Gift of Frost"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Starfall Coronet": {
+      "name": {
+        "en": "Starfall Coronet",
+        "ru": "Starfall Coronet"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Vox Omnium": {
+      "name": {
+        "en": "Vox Omnium",
+        "ru": "Vox Omnium"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Protection of the Prime": {
+      "name": {
+        "en": "Protection of the Prime",
+        "ru": "Protection of the Prime"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Scorn of the Earth": {
+      "name": {
+        "en": "Scorn of the Earth",
+        "ru": "Scorn of the Earth"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Hellhound's Sabatons": {
+      "name": {
+        "en": "Hellhound's Sabatons",
+        "ru": "Hellhound's Sabatons"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Kabraxis' Will": {
+      "name": {
+        "en": "Kabraxis' Will",
+        "ru": "Kabraxis' Will"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "The Eightfold Idol": {
+      "name": {
+        "en": "The Eightfold Idol",
+        "ru": "The Eightfold Idol"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Fields of Crimson": {
+      "name": {
+        "en": "Fields of Crimson",
+        "ru": "Fields of Crimson"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Twin Strikes": {
+      "name": {
+        "en": "Twin Strikes",
+        "ru": "Twin Strikes"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Gathlen's Birthright": {
+      "name": {
+        "en": "Gathlen's Birthright",
+        "ru": "Gathlen's Birthright"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Unsung Ascetic's Wraps": {
+      "name": {
+        "en": "Unsung Ascetic's Wraps",
+        "ru": "Unsung Ascetic's Wraps"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Waxing Gibbous": {
+      "name": {
+        "en": "Waxing Gibbous",
+        "ru": "Waxing Gibbous"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Cruor's Embrace": {
+      "name": {
+        "en": "Cruor's Embrace",
+        "ru": "Cruor's Embrace"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "Sanguivor, Blade of Zir": {
+      "name": {
+        "en": "Sanguivor, Blade of Zir",
+        "ru": "Sanguivor, Blade of Zir"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "Judgment of Auriel": {
+      "name": {
+        "en": "Judgment of Auriel",
+        "ru": "Judgment of Auriel"
+      },
+      "rarity": "unique",
+      "classes": "paladin"
+    },
+    "Judicant's Glaivehelm": {
+      "name": {
+        "en": "Judicant's Glaivehelm",
+        "ru": "Judicant's Glaivehelm"
+      },
+      "rarity": "unique",
+      "classes": "paladin"
+    },
+    "Shroud of Khanduras": {
+      "name": {
+        "en": "Shroud of Khanduras",
+        "ru": "Shroud of Khanduras"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Skyhunter": {
+      "name": {
+        "en": "Skyhunter",
+        "ru": "Skyhunter"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "The Umbracrux": {
+      "name": {
+        "en": "The Umbracrux",
+        "ru": "The Umbracrux"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Fang of the Vipermagi": {
+      "name": {
+        "en": "Fang of the Vipermagi",
+        "ru": "Fang of the Vipermagi"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Rimeblood": {
+      "name": {
+        "en": "Rimeblood",
+        "ru": "Rimeblood"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Staff of Lam Esen": {
+      "name": {
+        "en": "Staff of Lam Esen",
+        "ru": "Staff of Lam Esen"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Ring of the Midday Hunt": {
+      "name": {
+        "en": "Ring of the Midday Hunt",
+        "ru": "Ring of the Midday Hunt"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Ring of Writhing Moon": {
+      "name": {
+        "en": "Ring of Writhing Moon",
+        "ru": "Ring of Writhing Moon"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Dirge of Odium": {
+      "name": {
+        "en": "Dirge of Odium",
+        "ru": "Dirge of Odium"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Elegy": {
+      "name": {
+        "en": "Elegy",
+        "ru": "Elegy"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Fleshwrit Carapace": {
+      "name": {
+        "en": "Fleshwrit Carapace",
+        "ru": "Fleshwrit Carapace"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Mantle of Mountain's Fury": {
+      "name": {
+        "en": "Mantle of Mountain's Fury",
+        "ru": "Mantle of Mountain's Fury"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Unbroken Chain": {
+      "name": {
+        "en": "Unbroken Chain",
+        "ru": "Unbroken Chain"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Dark Howl": {
+      "name": {
+        "en": "Dark Howl",
+        "ru": "Dark Howl"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Dolmen Stone": {
+      "name": {
+        "en": "Dolmen Stone",
+        "ru": "Dolmen Stone"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Kilt of Blackwing": {
+      "name": {
+        "en": "Kilt of Blackwing",
+        "ru": "Kilt of Blackwing"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Gospel of the Devotee": {
+      "name": {
+        "en": "Gospel of the Devotee",
+        "ru": "Gospel of the Devotee"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "Will of Rathma": {
+      "name": {
+        "en": "Will of Rathma",
+        "ru": "Will of Rathma"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "Cathedral's Song": {
+      "name": {
+        "en": "Cathedral's Song",
+        "ru": "Cathedral's Song"
+      },
+      "rarity": "unique",
+      "classes": "paladin"
+    },
+    "Herald's Morningstar": {
+      "name": {
+        "en": "Herald's Morningstar",
+        "ru": "Herald's Morningstar"
+      },
+      "rarity": "unique",
+      "classes": "paladin"
+    },
+    "Cassia's Grace": {
+      "name": {
+        "en": "Cassia's Grace",
+        "ru": "Cassia's Grace"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Windforce": {
+      "name": {
+        "en": "Windforce",
+        "ru": "Windforce"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Writhing Band of Trickery": {
+      "name": {
+        "en": "Writhing Band of Trickery",
+        "ru": "Writhing Band of Trickery"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Flamescar": {
+      "name": {
+        "en": "Flamescar",
+        "ru": "Flamescar"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Iceheart Brais": {
+      "name": {
+        "en": "Iceheart Brais",
+        "ru": "Iceheart Brais"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Molten Band": {
+      "name": {
+        "en": "Molten Band",
+        "ru": "Molten Band"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Band of First Breath": {
+      "name": {
+        "en": "Band of First Breath",
+        "ru": "Band of First Breath"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Sunbird's Gorget": {
+      "name": {
+        "en": "Sunbird's Gorget",
+        "ru": "Sunbird's Gorget"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Cowl of Malefic Torment": {
+      "name": {
+        "en": "Cowl of Malefic Torment",
+        "ru": "Cowl of Malefic Torment"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Infernal Homunculus": {
+      "name": {
+        "en": "Infernal Homunculus",
+        "ru": "Infernal Homunculus"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "The Blade of Sight Aflame": {
+      "name": {
+        "en": "The Blade of Sight Aflame",
+        "ru": "The Blade of Sight Aflame"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Dark Stalker's Medallion": {
+      "name": {
+        "en": "Dark Stalker's Medallion",
+        "ru": "Dark Stalker's Medallion"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Rage of Harrogath": {
+      "name": {
+        "en": "Rage of Harrogath",
+        "ru": "Rage of Harrogath"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Sabre of Tsasgal": {
+      "name": {
+        "en": "Sabre of Tsasgal",
+        "ru": "Sabre of Tsasgal"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Fractured Runestone": {
+      "name": {
+        "en": "Fractured Runestone",
+        "ru": "Fractured Runestone"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Greenwalker's Oath": {
+      "name": {
+        "en": "Greenwalker's Oath",
+        "ru": "Greenwalker's Oath"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Mark of the Old Wolf": {
+      "name": {
+        "en": "Mark of the Old Wolf",
+        "ru": "Mark of the Old Wolf"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Mutilator Plate": {
+      "name": {
+        "en": "Mutilator Plate",
+        "ru": "Mutilator Plate"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "Path of Trag'Oul": {
+      "name": {
+        "en": "Path of Trag'Oul",
+        "ru": "Path of Trag'Oul"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "The Undercrown": {
+      "name": {
+        "en": "The Undercrown",
+        "ru": "The Undercrown"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "Supplication": {
+      "name": {
+        "en": "Supplication",
+        "ru": "Supplication"
+      },
+      "rarity": "unique",
+      "classes": "paladin"
+    },
+    "Ward of the White Dove": {
+      "name": {
+        "en": "Ward of the White Dove",
+        "ru": "Ward of the White Dove"
+      },
+      "rarity": "unique",
+      "classes": "paladin"
+    },
+    "Bands of Ichorous Rose": {
+      "name": {
+        "en": "Bands of Ichorous Rose",
+        "ru": "Bands of Ichorous Rose"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Condemnation": {
+      "name": {
+        "en": "Condemnation",
+        "ru": "Condemnation"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Sea Lord's Fine Gloves": {
+      "name": {
+        "en": "Sea Lord's Fine Gloves",
+        "ru": "Sea Lord's Fine Gloves"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Blue Rose": {
+      "name": {
+        "en": "Blue Rose",
+        "ru": "Blue Rose"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Galvanic Azurite": {
+      "name": {
+        "en": "Galvanic Azurite",
+        "ru": "Galvanic Azurite"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Staff of Endless Rage": {
+      "name": {
+        "en": "Staff of Endless Rage",
+        "ru": "Staff of Endless Rage"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Widow's Web": {
+      "name": {
+        "en": "Widow's Web",
+        "ru": "Widow's Web"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Wushe Nak Pa": {
+      "name": {
+        "en": "Wushe Nak Pa",
+        "ru": "Wushe Nak Pa"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Gauntlets of Sheol": {
+      "name": {
+        "en": "Gauntlets of Sheol",
+        "ru": "Gauntlets of Sheol"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Morlu Fleshward": {
+      "name": {
+        "en": "Morlu Fleshward",
+        "ru": "Morlu Fleshward"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Rictus of Terror": {
+      "name": {
+        "en": "Rictus of Terror",
+        "ru": "Rictus of Terror"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Scourge of Duriel": {
+      "name": {
+        "en": "Scourge of Duriel",
+        "ru": "Scourge of Duriel"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Ancients' Oath": {
+      "name": {
+        "en": "Ancients' Oath",
+        "ru": "Ancients' Oath"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Emblem of Staalbreak": {
+      "name": {
+        "en": "Emblem of Staalbreak",
+        "ru": "Emblem of Staalbreak"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Hellhammer": {
+      "name": {
+        "en": "Hellhammer",
+        "ru": "Hellhammer"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Greenwalker's Signet": {
+      "name": {
+        "en": "Greenwalker's Signet",
+        "ru": "Greenwalker's Signet"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Insatiable Fury": {
+      "name": {
+        "en": "Insatiable Fury",
+        "ru": "Insatiable Fury"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Storm's Companion": {
+      "name": {
+        "en": "Storm's Companion",
+        "ru": "Storm's Companion"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Ebonpiercer": {
+      "name": {
+        "en": "Ebonpiercer",
+        "ru": "Ebonpiercer"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "Kessime's Legacy": {
+      "name": {
+        "en": "Kessime's Legacy",
+        "ru": "Kessime's Legacy"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "Lidless Wall": {
+      "name": {
+        "en": "Lidless Wall",
+        "ru": "Lidless Wall"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "Argent Veil": {
+      "name": {
+        "en": "Argent Veil",
+        "ru": "Argent Veil"
+      },
+      "rarity": "unique",
+      "classes": "paladin"
+    },
+    "Dawnfire": {
+      "name": {
+        "en": "Dawnfire",
+        "ru": "Dawnfire"
+      },
+      "rarity": "unique",
+      "classes": "paladin"
+    },
+    "Assassin's Stride": {
+      "name": {
+        "en": "Assassin's Stride",
+        "ru": "Assassin's Stride"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Beastfall Boots": {
+      "name": {
+        "en": "Beastfall Boots",
+        "ru": "Beastfall Boots"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Deathmask of Nirmitruq": {
+      "name": {
+        "en": "Deathmask of Nirmitruq",
+        "ru": "Deathmask of Nirmitruq"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Drognan's Anguish": {
+      "name": {
+        "en": "Drognan's Anguish",
+        "ru": "Drognan's Anguish"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Esadora's Overflowing Cameo": {
+      "name": {
+        "en": "Esadora's Overflowing Cameo",
+        "ru": "Esadora's Overflowing Cameo"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Orsivane": {
+      "name": {
+        "en": "Orsivane",
+        "ru": "Orsivane"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Craze of the Dead God": {
+      "name": {
+        "en": "Craze of the Dead God",
+        "ru": "Craze of the Dead God"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Jacinth Shell": {
+      "name": {
+        "en": "Jacinth Shell",
+        "ru": "Jacinth Shell"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Anathema of the Primes": {
+      "name": {
+        "en": "Anathema of the Primes",
+        "ru": "Anathema of the Primes"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Night Terror": {
+      "name": {
+        "en": "Night Terror",
+        "ru": "Night Terror"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Scepter of the Three": {
+      "name": {
+        "en": "Scepter of the Three",
+        "ru": "Scepter of the Three"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Bane of Ahjad-Den": {
+      "name": {
+        "en": "Bane of Ahjad-Den",
+        "ru": "Bane of Ahjad-Den"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Nomad's Longing Heart": {
+      "name": {
+        "en": "Nomad's Longing Heart",
+        "ru": "Nomad's Longing Heart"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Ugly Bastard Helm": {
+      "name": {
+        "en": "Ugly Bastard Helm",
+        "ru": "Ugly Bastard Helm"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Fleshrender": {
+      "name": {
+        "en": "Fleshrender",
+        "ru": "Fleshrender"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Ifeh's Dire Totem": {
+      "name": {
+        "en": "Ifeh's Dire Totem",
+        "ru": "Ifeh's Dire Totem"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Might of the Ursine": {
+      "name": {
+        "en": "Might of the Ursine",
+        "ru": "Might of the Ursine"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Blood Wake": {
+      "name": {
+        "en": "Blood Wake",
+        "ru": "Blood Wake"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "Pact of Bone": {
+      "name": {
+        "en": "Pact of Bone",
+        "ru": "Pact of Bone"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "The Gloom Ward": {
+      "name": {
+        "en": "The Gloom Ward",
+        "ru": "The Gloom Ward"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "Gate of the Red Dawn": {
+      "name": {
+        "en": "Gate of the Red Dawn",
+        "ru": "Gate of the Red Dawn"
+      },
+      "rarity": "unique",
+      "classes": "paladin"
+    },
+    "Mantle of the Grey": {
+      "name": {
+        "en": "Mantle of the Grey",
+        "ru": "Mantle of the Grey"
+      },
+      "rarity": "unique",
+      "classes": "paladin"
+    },
+    "Etna's Lost Dagger": {
+      "name": {
+        "en": "Etna's Lost Dagger",
+        "ru": "Etna's Lost Dagger"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Scoundrel's Leathers": {
+      "name": {
+        "en": "Scoundrel's Leathers",
+        "ru": "Scoundrel's Leathers"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Shrouded Gift": {
+      "name": {
+        "en": "Shrouded Gift",
+        "ru": "Shrouded Gift"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Flameweaver": {
+      "name": {
+        "en": "Flameweaver",
+        "ru": "Flameweaver"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Sidhe Bindings": {
+      "name": {
+        "en": "Sidhe Bindings",
+        "ru": "Sidhe Bindings"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Tal Rasha's Iridescent Loop": {
+      "name": {
+        "en": "Tal Rasha's Iridescent Loop",
+        "ru": "Tal Rasha's Iridescent Loop"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Protean Heart": {
+      "name": {
+        "en": "Protean Heart",
+        "ru": "Protean Heart"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Sepazontec": {
+      "name": {
+        "en": "Sepazontec",
+        "ru": "Sepazontec"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Bridle of Tor'Baalos": {
+      "name": {
+        "en": "Bridle of Tor'Baalos",
+        "ru": "Bridle of Tor'Baalos"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Spine of Tathamet": {
+      "name": {
+        "en": "Spine of Tathamet",
+        "ru": "Spine of Tathamet"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "The Fecund Seal": {
+      "name": {
+        "en": "The Fecund Seal",
+        "ru": "The Fecund Seal"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Chainscourged Mail": {
+      "name": {
+        "en": "Chainscourged Mail",
+        "ru": "Chainscourged Mail"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Ramaladni's Magnum Opus": {
+      "name": {
+        "en": "Ramaladni's Magnum Opus",
+        "ru": "Ramaladni's Magnum Opus"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Ring of Red Furor": {
+      "name": {
+        "en": "Ring of Red Furor",
+        "ru": "Ring of Red Furor"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Fury of the Wilds": {
+      "name": {
+        "en": "Fury of the Wilds",
+        "ru": "Fury of the Wilds"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Heart of Azgar": {
+      "name": {
+        "en": "Heart of Azgar",
+        "ru": "Heart of Azgar"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Purified Lightbringer": {
+      "name": {
+        "en": "Purified Lightbringer",
+        "ru": "Purified Lightbringer"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Mace of King Leoric": {
+      "name": {
+        "en": "Mace of King Leoric",
+        "ru": "Mace of King Leoric"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "Red Blessing": {
+      "name": {
+        "en": "Red Blessing",
+        "ru": "Red Blessing"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "Vengeful Sinew": {
+      "name": {
+        "en": "Vengeful Sinew",
+        "ru": "Vengeful Sinew"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "March of the Stalwart Soul": {
+      "name": {
+        "en": "March of the Stalwart Soul",
+        "ru": "March of the Stalwart Soul"
+      },
+      "rarity": "unique",
+      "classes": "paladin"
+    },
+    "Red Sermon": {
+      "name": {
+        "en": "Red Sermon",
+        "ru": "Red Sermon"
+      },
+      "rarity": "unique",
+      "classes": "paladin"
+    },
+    "Cowl of the Nameless": {
+      "name": {
+        "en": "Cowl of the Nameless",
+        "ru": "Cowl of the Nameless"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Fist of the Iron Rose": {
+      "name": {
+        "en": "Fist of the Iron Rose",
+        "ru": "Fist of the Iron Rose"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Scoundrel's Kiss": {
+      "name": {
+        "en": "Scoundrel's Kiss",
+        "ru": "Scoundrel's Kiss"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Emberfury": {
+      "name": {
+        "en": "Emberfury",
+        "ru": "Emberfury"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Shanar's Resonance": {
+      "name": {
+        "en": "Shanar's Resonance",
+        "ru": "Shanar's Resonance"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Staff of Zerae": {
+      "name": {
+        "en": "Staff of Zerae",
+        "ru": "Staff of Zerae"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Hesha e Kesungi": {
+      "name": {
+        "en": "Hesha e Kesungi",
+        "ru": "Hesha e Kesungi"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Path of the Emissary": {
+      "name": {
+        "en": "Path of the Emissary",
+        "ru": "Path of the Emissary"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Hellbrand Signet": {
+      "name": {
+        "en": "Hellbrand Signet",
+        "ru": "Hellbrand Signet"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Lurid Pact": {
+      "name": {
+        "en": "Lurid Pact",
+        "ru": "Lurid Pact"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Moloch's Beating Flame": {
+      "name": {
+        "en": "Moloch's Beating Flame",
+        "ru": "Moloch's Beating Flame"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Nails of the Gore-Crowned": {
+      "name": {
+        "en": "Nails of the Gore-Crowned",
+        "ru": "Nails of the Gore-Crowned"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Battle Trance": {
+      "name": {
+        "en": "Battle Trance",
+        "ru": "Battle Trance"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Hooves of the Mountain God": {
+      "name": {
+        "en": "Hooves of the Mountain God",
+        "ru": "Hooves of the Mountain God"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "The Third Blade": {
+      "name": {
+        "en": "The Third Blade",
+        "ru": "The Third Blade"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Dirge of Airidah": {
+      "name": {
+        "en": "Dirge of Airidah",
+        "ru": "Dirge of Airidah"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Mad Wolf's Glee": {
+      "name": {
+        "en": "Mad Wolf's Glee",
+        "ru": "Mad Wolf's Glee"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Wildheart Hunger": {
+      "name": {
+        "en": "Wildheart Hunger",
+        "ru": "Wildheart Hunger"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Blood Moon Breeches": {
+      "name": {
+        "en": "Blood Moon Breeches",
+        "ru": "Blood Moon Breeches"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "Bloodless Scream": {
+      "name": {
+        "en": "Bloodless Scream",
+        "ru": "Bloodless Scream"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "Ring of the Sacrilegious Soul": {
+      "name": {
+        "en": "Ring of the Sacrilegious Soul",
+        "ru": "Ring of the Sacrilegious Soul"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "Griswold's Opus": {
+      "name": {
+        "en": "Griswold's Opus",
+        "ru": "Griswold's Opus"
+      },
+      "rarity": "unique",
+      "classes": "paladin"
+    },
+    "Herald of Zakarum": {
+      "name": {
+        "en": "Herald of Zakarum",
+        "ru": "Herald of Zakarum"
+      },
+      "rarity": "unique",
+      "classes": "paladin"
+    },
+    "Asheara's Khanjar": {
+      "name": {
+        "en": "Asheara's Khanjar",
+        "ru": "Asheara's Khanjar"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Eyes in the Dark": {
+      "name": {
+        "en": "Eyes in the Dark",
+        "ru": "Eyes in the Dark"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Gladiator's Triumph": {
+      "name": {
+        "en": "Gladiator's Triumph",
+        "ru": "Gladiator's Triumph"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Esu's Heirloom": {
+      "name": {
+        "en": "Esu's Heirloom",
+        "ru": "Esu's Heirloom"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Fractured Winterglass": {
+      "name": {
+        "en": "Fractured Winterglass",
+        "ru": "Fractured Winterglass"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Hail of Verglas": {
+      "name": {
+        "en": "Hail of Verglas",
+        "ru": "Hail of Verglas"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Echo of Kwatli": {
+      "name": {
+        "en": "Echo of Kwatli",
+        "ru": "Echo of Kwatli"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Ring of the Midnight Sun": {
+      "name": {
+        "en": "Ring of the Midnight Sun",
+        "ru": "Ring of the Midnight Sun"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Rod of Kepeleke": {
+      "name": {
+        "en": "Rod of Kepeleke",
+        "ru": "Rod of Kepeleke"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Bindings of Attrition": {
+      "name": {
+        "en": "Bindings of Attrition",
+        "ru": "Bindings of Attrition"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Footfalls of the Waning World": {
+      "name": {
+        "en": "Footfalls of the Waning World",
+        "ru": "Footfalls of the Waning World"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Hecaton Chasm": {
+      "name": {
+        "en": "Hecaton Chasm",
+        "ru": "Hecaton Chasm"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Litany of Sable": {
+      "name": {
+        "en": "Litany of Sable",
+        "ru": "Litany of Sable"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Arreat's Bearing": {
+      "name": {
+        "en": "Arreat's Bearing",
+        "ru": "Arreat's Bearing"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "The Open Eye of Gorgorra": {
+      "name": {
+        "en": "The Open Eye of Gorgorra",
+        "ru": "The Open Eye of Gorgorra"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Tuskhelm of Joritz the Mighty": {
+      "name": {
+        "en": "Tuskhelm of Joritz the Mighty",
+        "ru": "Tuskhelm of Joritz the Mighty"
+      },
+      "rarity": "unique",
+      "classes": "barbarian"
+    },
+    "Earthbreaker": {
+      "name": {
+        "en": "Earthbreaker",
+        "ru": "Earthbreaker"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Khamsin Steppewalkers": {
+      "name": {
+        "en": "Khamsin Steppewalkers",
+        "ru": "Khamsin Steppewalkers"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Mjölnic Ryng": {
+      "name": {
+        "en": "Mjölnic Ryng",
+        "ru": "Mjölnic Ryng"
+      },
+      "rarity": "unique",
+      "classes": "druid"
+    },
+    "Gravewalker's Hand": {
+      "name": {
+        "en": "Gravewalker's Hand",
+        "ru": "Gravewalker's Hand"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "Omen of Pain": {
+      "name": {
+        "en": "Omen of Pain",
+        "ru": "Omen of Pain"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "The Unmaker": {
+      "name": {
+        "en": "The Unmaker",
+        "ru": "The Unmaker"
+      },
+      "rarity": "unique",
+      "classes": "necromancer"
+    },
+    "Arcadia": {
+      "name": {
+        "en": "Arcadia",
+        "ru": "Arcadia"
+      },
+      "rarity": "unique",
+      "classes": "paladin"
+    },
+    "Sundered Night": {
+      "name": {
+        "en": "Sundered Night",
+        "ru": "Sundered Night"
+      },
+      "rarity": "unique",
+      "classes": "paladin"
+    },
+    "Grasp of Shadow": {
+      "name": {
+        "en": "Grasp of Shadow",
+        "ru": "Grasp of Shadow"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Misericorde": {
+      "name": {
+        "en": "Misericorde",
+        "ru": "Misericorde"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Word of Hakan": {
+      "name": {
+        "en": "Word of Hakan",
+        "ru": "Word of Hakan"
+      },
+      "rarity": "unique",
+      "classes": "rogue"
+    },
+    "Axial Conduit": {
+      "name": {
+        "en": "Axial Conduit",
+        "ru": "Axial Conduit"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Ophidian Iris": {
+      "name": {
+        "en": "Ophidian Iris",
+        "ru": "Ophidian Iris"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Raiment of the Infinite": {
+      "name": {
+        "en": "Raiment of the Infinite",
+        "ru": "Raiment of the Infinite"
+      },
+      "rarity": "unique",
+      "classes": "sorcerer"
+    },
+    "Harmony of Ebewaka": {
+      "name": {
+        "en": "Harmony of Ebewaka",
+        "ru": "Harmony of Ebewaka"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Loyalty's Mantle": {
+      "name": {
+        "en": "Loyalty's Mantle",
+        "ru": "Loyalty's Mantle"
+      },
+      "rarity": "unique",
+      "classes": "spiritborn"
+    },
+    "Eye of Baal": {
+      "name": {
+        "en": "Eye of Baal",
+        "ru": "Eye of Baal"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Hand of Apotheosis": {
+      "name": {
+        "en": "Hand of Apotheosis",
+        "ru": "Hand of Apotheosis"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "Sashes of the Wretched": {
+      "name": {
+        "en": "Sashes of the Wretched",
+        "ru": "Sashes of the Wretched"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    },
+    "The Hemat Stone": {
+      "name": {
+        "en": "The Hemat Stone",
+        "ru": "The Hemat Stone"
+      },
+      "rarity": "unique",
+      "classes": "warlock"
+    }
+  }
+}

@@ -581,6 +581,28 @@ async function build() {
     html = html.replace(/{{BASE_URL}}/g, BASE_URL);
     html = html.replace(/{{GAME_COLOR}}/g, escapeAttr(gameColor));
     html = html.replace(/{{GAME_CARD_HTML}}/g, cardHtml);
+    const toolsBannerHtml = gameId === 'diablo-iv' ? `
+      <section class="game-card__panel sf-tool-banner-d4" style="margin-top: 1rem; width: 100%; background: linear-gradient(135deg, rgba(99, 102, 241, 0.12) 0%, rgba(168, 85, 247, 0.08) 50%, rgba(10, 14, 24, 0.5) 100%); border: 1px solid rgba(168, 85, 247, 0.25); border-radius: 14px; padding: 1.25rem 1.5rem; display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; flex-wrap: wrap;">
+        <div style="display: flex; align-items: center; gap: 1rem; min-width: 280px; flex: 1;">
+          <div style="width: 48px; height: 48px; border-radius: 12px; background: rgba(168, 85, 247, 0.18); border: 1px solid rgba(168, 85, 247, 0.35); display: flex; align-items: center; justify-content: center; color: #c084fc; flex-shrink: 0;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="14.5 17.5 3 6 3 3 6 3 17.5 14.5"/><line x1="13" y1="19" x2="19" y2="13"/><line x1="16" y1="16" x2="20" y2="20"/><line x1="19" y1="21" x2="21" y2="19"/><polyline points="14.5 6.5 18 3 21 3 21 6 17.5 9.5"/></svg>
+          </div>
+          <div>
+            <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.25rem;">
+              <span style="font-size: 0.7rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: #c084fc; background: rgba(168, 85, 247, 0.15); padding: 0.15rem 0.5rem; border-radius: 9999px;">FEATURE TOOL</span>
+              <h3 style="margin: 0; font-size: 1.15rem; font-weight: 700; color: #ffffff;">Boss Loot Tables</h3>
+            </div>
+            <p style="margin: 0; font-size: 0.875rem; color: #cbd5e1; line-height: 1.45;">
+              Dedicated drop tables for Duriel, Andariel, and all Torment bosses in Diablo IV. Check class-specific Uniques, Mythics, and summoning materials.
+            </p>
+          </div>
+        </div>
+        <a href="./boss-loot/" class="sf-boss-action-btn" style="text-decoration: none; padding: 0.65rem 1.35rem; font-size: 0.875rem; font-weight: 700; white-space: nowrap; border-radius: 10px; background: var(--accent, #6366f1); color: #ffffff; display: inline-flex; align-items: center; gap: 0.5rem;">
+          <span>Open Boss Loot Database →</span>
+        </a>
+      </section>
+    ` : '';
+    html = html.replace(/{{GAME_TOOLS_BANNER}}/g, toolsBannerHtml);
     html = html.replace(/{{ABOUT_HTML}}/g, aboutHtml);
     html = html.replace(/{{ABOUT_JSON}}/g, escapeJsonForScript(aboutJson));
     html = html.replace(/{{CANONICAL_URL}}/g, escapeAttr(canonicalUrl));
@@ -817,6 +839,63 @@ async function build() {
   fs.writeFileSync(path.join(widgetDir, 'index.html'), widgetHtmlContent, 'utf-8');
   console.log('[SSG] widget/index.html generated successfully.');
 
+  // 5c. Generate games/diablo-iv/boss-loot/index.html
+  const bossLootTemplatePath = path.join(__dirname, '../src/templates/d4-boss-loot.html');
+  const bossLootDataPath = path.join(__dirname, '../data/d4-boss-loot.json');
+
+  if (fs.existsSync(bossLootTemplatePath) && fs.existsSync(bossLootDataPath)) {
+    console.log('[SSG] Compiling Diablo IV Boss Loot Tables page (games/diablo-iv/boss-loot)...');
+    const bossLootTemplate = fs.readFileSync(bossLootTemplatePath, 'utf-8');
+    let bossLootData = {};
+    try {
+      bossLootData = JSON.parse(fs.readFileSync(bossLootDataPath, 'utf-8'));
+    } catch (e) {
+      console.warn('[SSG] Failed reading d4-boss-loot.json');
+    }
+
+    const { renderBossLoot } = await import('../src/components/BossLoot.js');
+    const bossLootContentHtml = renderBossLoot(bossLootData, { lang: 'en' });
+
+    const pageTitle = "Diablo 4 Boss Loot Tables: Dedicated Drops & Summoning Database — SeasonForge";
+    const pageDesc = "Dedicated boss drop tables for Duriel, Andariel, Lord Zir, Varshan, Grigoire and all Torment bosses in Diablo IV. Unique and Mythic drops organized by class and boss.";
+    const canonicalUrl = `${BASE_URL}/games/diablo-iv/boss-loot/`;
+
+    const schemaObj = {
+      "@context": "https://schema.org",
+      "@type": "ItemPage",
+      "name": pageTitle,
+      "url": canonicalUrl,
+      "description": pageDesc,
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": BASE_URL },
+          { "@type": "ListItem", "position": 2, "name": "Games", "item": `${BASE_URL}/#tracker` },
+          { "@type": "ListItem", "position": 3, "name": "Diablo IV", "item": `${BASE_URL}/games/diablo-iv/` },
+          { "@type": "ListItem", "position": 4, "name": "Boss Loot Tables", "item": canonicalUrl }
+        ]
+      }
+    };
+
+    let bossLootHtml = bossLootTemplate
+      .replace(/{{PAGE_TITLE}}/g, escapeHtml(pageTitle))
+      .replace(/{{PAGE_DESCRIPTION}}/g, escapeAttr(pageDesc))
+      .replace(/{{CANONICAL_URL}}/g, escapeAttr(canonicalUrl))
+      .replace(/{{BASE_URL}}/g, BASE_URL)
+      .replace(/{{SCHEMA_JSONLD}}/g, escapeJsonForScript(JSON.stringify(schemaObj, null, 2)))
+      .replace(/{{BOSS_LOOT_CONTENT}}/g, bossLootContentHtml)
+      .replace(/{{BOSS_LOOT_JSON}}/g, escapeJsonForScript(JSON.stringify(bossLootData)))
+      .replace(/{{LAST_CHECKED_TIME}}/g, lastCheckedFormatted)
+      .replace(/{{LAST_UPDATED_TIME}}/g, lastUpdatedFormatted);
+
+    const bossLootDir = path.join(__dirname, '../games/diablo-iv/boss-loot');
+    if (!fs.existsSync(bossLootDir)) {
+      fs.mkdirSync(bossLootDir, { recursive: true });
+    }
+    fs.writeFileSync(path.join(bossLootDir, 'index.html'), bossLootHtml, 'utf-8');
+    console.log('[SSG] games/diablo-iv/boss-loot/index.html generated successfully.');
+  }
+
   // 6. Generate sitemap.xml
   console.log('[SSG] Generating sitemap.xml...');
   const todayStr = new Date().toISOString().split('T')[0];
@@ -895,7 +974,99 @@ Sitemap: ${BASE_URL}/sitemap.xml
   console.log(`=== SSG Complete: Generated detail pages for ${games.length} games ===`);
 
   // 8. Automated verification of all generated pages
+  // Apply maintenance view to all generated internal pages
+  applyMaintenanceToInternalPages(BASE_URL, games, generatedSeasonUrls);
+
   validateGeneratedPages(BASE_URL, games, generatedSeasonUrls);
+}
+
+function applyMaintenanceToInternalPages(BASE_URL, games, generatedSeasonUrls) {
+  const rootDir = path.join(__dirname, '..');
+  const targets = [
+    path.join(rootDir, 'events/index.html'),
+    path.join(rootDir, 'changelog/index.html'),
+    path.join(rootDir, 'donate/index.html'),
+    path.join(rootDir, 'privacy/index.html'),
+    path.join(rootDir, 'games/diablo-iv/boss-loot/index.html')
+  ];
+
+  for (const game of games) {
+    targets.push(path.join(rootDir, `games/${game.id}/index.html`));
+  }
+  for (const seasonUrl of generatedSeasonUrls) {
+    const relativePath = seasonUrl.replace(BASE_URL, '');
+    targets.push(path.join(rootDir, relativePath, 'index.html'));
+  }
+
+  for (const filePath of targets) {
+    if (!fs.existsSync(filePath)) continue;
+    let html = fs.readFileSync(filePath, 'utf-8');
+    const relRoot = path.relative(path.dirname(filePath), rootDir).replace(/\\/g, '/') || '.';
+
+    const maintenanceBody = `  <body>
+    <div id="hero-parallax-bg" class="hero-parallax-bg" aria-hidden="true">
+      <img src="${relRoot}/assets/images/hero-parallax/bg.webp" class="hero-parallax__layer hero-parallax__bg" alt="" />
+      <img src="${relRoot}/assets/images/hero-parallax/body.webp" class="hero-parallax__layer hero-parallax__body" alt="" />
+      <img src="${relRoot}/assets/images/hero-parallax/head.webp" class="hero-parallax__layer hero-parallax__head" alt="" />
+      <img src="${relRoot}/assets/images/hero-parallax/eyes.webp" class="hero-parallax__layer hero-parallax__eyes" alt="" />
+      <div class="hero-parallax__overlay"></div>
+    </div>
+    <div class="maintenance-shell">
+      <header class="maintenance-header">
+        <div class="app-header__logo-block">
+          <a href="/" class="app-header__icon" style="padding: 0; overflow: hidden; background: transparent; border: none; display: block; text-decoration: none;">
+            <img src="${relRoot}/assets/favicon.png" alt="SeasonForge Icon" style="width: 100%; height: 100%; object-fit: cover; border-radius: inherit;" />
+          </a>
+          <a href="/" style="text-decoration: none; color: inherit;">
+            <h1 class="app-header__title">SeasonForge</h1>
+          </a>
+        </div>
+        <div class="maintenance-header__tools">
+          <button id="maintenance-lang-btn" class="header-neon-btn lang-switcher__btn lang-switcher__btn--toggle" title="Переключить на русский">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <span>EN</span>
+          </button>
+          <button id="feedback-trigger-btn" class="header-neon-btn feedback-trigger-btn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <span id="lbl-feedback-btn">Feedback</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="maintenance-main">
+        <section class="maintenance-card" aria-labelledby="maintenance-title">
+          <div class="maintenance-card__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="10" y1="15" x2="10" y2="9"/><line x1="14" y1="15" x2="14" y2="9"/></svg>
+          </div>
+          <span class="maintenance-card__badge">
+            <span class="maintenance-card__dot" aria-hidden="true"></span>
+            <span id="maintenance-badge-text">Paused</span>
+          </span>
+          <h2 class="maintenance-card__title" id="maintenance-title">SeasonForge is temporarily unavailable</h2>
+          <p class="maintenance-card__desc" id="maintenance-desc">The project is currently on hold and season data is not being updated. Thank you for using SeasonForge.</p>
+          <div class="maintenance-card__actions">
+            <button type="button" class="header-neon-btn feedback-trigger-btn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              <span id="maintenance-feedback-label">Feedback</span>
+            </button>
+          </div>
+        </section>
+      </main>
+
+      <footer class="maintenance-footer">
+        <span class="app-footer__copy">© 2026 SeasonForge</span>
+      </footer>
+    </div>
+
+    <div id="toast-root"></div>
+    <div id="modal-root"></div>
+    <script type="module" src="${relRoot}/src/maintenance.js?v=2.3.15"></script>
+  </body>`;
+
+    html = html.replace(/<body[\s\S]*?<\/body>/i, maintenanceBody);
+    fs.writeFileSync(filePath, html, 'utf-8');
+  }
+  console.log(`[SSG] Applied maintenance view to ${targets.length} internal pages.`);
 }
 
 function validateGeneratedPages(BASE_URL, games, generatedSeasonUrls) {

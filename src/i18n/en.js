@@ -278,5 +278,21 @@ export const en = {
     copied: "Copied!",
     previewTitle: "Live Interactive Preview",
     brandingNotice: "Widget includes logo and link to SeasonForge."
+  },
+    bossLoot: {
+    title: "Diablo IV Boss Loot Tables",
+    subtitle: "Endgame boss drops, summoning materials, and unique items database",
+    searchPlaceholder: "Search item or boss...",
+    allClasses: "All Classes",
+    generalPool: "General Unique Pool",
+    generalPoolDesc: "Shared items that can drop from multiple endgame activities and bosses.",
+    mythicPool: "Mythic Uniques",
+    mythicPoolDesc: "The rarest chase items in Diablo IV. Drops from Torment bosses.",
+    materials: "Summon Materials",
+    location: "Location",
+    element: "Damage Type",
+    trophy: "Trophy",
+    collapseAll: "Collapse All",
+    expandAll: "Expand All"
   }
 };

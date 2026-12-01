@@ -1,10 +1,8 @@
 name: Update Seasons
 
 on:
-  schedule:
-    - cron: '23 */12 * * *' # Run every 12 hours
-  repository_dispatch:
-    types: [deploy-approved] # Triggered when approved via Telegram button
+  # schedule:
+  #   - cron: '23 */12 * * *' # Paused while site is in maintenance mode
   workflow_dispatch: # Enable manual triggers
 
 permissions:

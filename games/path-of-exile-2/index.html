@@ -35,7 +35,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" />
 
-    <link rel="stylesheet" href="../../src/styles/v2/dist/v2-bundle.min.css?v=2.3.13" />
+    <link rel="stylesheet" href="../../src/styles/v2/dist/v2-bundle.min.css?v=2.3.14" />
     <link rel="icon" href="../../assets/favicon.png" type="image/png" />
     <link rel="manifest" href="../../manifest.json" />
     <meta name="theme-color" content="#0b0f19" />
@@ -133,7 +133,7 @@
   ]
 }</script>
   </head>
-  <body>
+    <body>
     <div id="hero-parallax-bg" class="hero-parallax-bg" aria-hidden="true">
       <img src="../../assets/images/hero-parallax/bg.webp" class="hero-parallax__layer hero-parallax__bg" alt="" />
       <img src="../../assets/images/hero-parallax/body.webp" class="hero-parallax__layer hero-parallax__body" alt="" />
@@ -141,567 +141,55 @@
       <img src="../../assets/images/hero-parallax/eyes.webp" class="hero-parallax__layer hero-parallax__eyes" alt="" />
       <div class="hero-parallax__overlay"></div>
     </div>
-    <header class="app-header">
-      <h1 class="sr-only">Path of Exile 2 — Next League Start &amp; Release Date Countdown | SeasonForge</h1>
-      <a href="../../" class="app-header__logo-block" style="text-decoration: none; color: inherit;">
-        <div class="app-header__icon" style="padding: 0; overflow: hidden; background: transparent; border: none;">
-          <img src="../../assets/favicon.png" alt="SeasonForge Icon" style="width: 100%; height: 100%; object-fit: cover; border-radius: inherit;" />
+    <div class="maintenance-shell">
+      <header class="maintenance-header">
+        <div class="app-header__logo-block">
+          <a href="/" class="app-header__icon" style="padding: 0; overflow: hidden; background: transparent; border: none; display: block; text-decoration: none;">
+            <img src="../../assets/favicon.png" alt="SeasonForge Icon" style="width: 100%; height: 100%; object-fit: cover; border-radius: inherit;" />
+          </a>
+          <a href="/" style="text-decoration: none; color: inherit;">
+            <h1 class="app-header__title">SeasonForge</h1>
+          </a>
         </div>
-        <div>
-          <div class="app-header__title">SeasonForge</div>
-          <p class="app-header__subtitle" id="app-header-subtitle">Monitoring current and upcoming seasons of major action RPGs</p>
-        </div>
-      </a>
-      <div class="app-header__right-block">
-        <a href="../../changelog/#latest" class="app-header__meta app-header__meta-link" data-tooltip="Update History ↗">
-          <div class="app-header__meta-item">
-            <span class="app-header__meta-label" id="lbl-status-check"><span class="status-dot"></span> Checked</span>
-            <strong id="last-checked-time">Oct 22, 20:59 UTC</strong>
-          </div>
-          <div class="app-header__meta-item">
-            <span class="app-header__meta-label" id="lbl-last-updated">Updated</span>
-            <strong id="last-updated-time">Oct 22, 17:00 UTC</strong>
-          </div>
-        </a>
-        <div class="app-header__tools">
-          <div id="lang-switcher" class="lang-switcher">
-            <button class="header-neon-btn lang-switcher__btn lang-switcher__btn--toggle" data-lang-val="ru" title="Переключить на русский">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-              <span>EN</span>
-            </button>
-          </div>
-          <button id="mobile-app-trigger-btn" class="header-neon-btn mobile-app-trigger-btn">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="17" r="1" fill="currentColor"/></svg>
-            <span id="lbl-mobile-app-btn">App</span>
+        <div class="maintenance-header__tools">
+          <button id="maintenance-lang-btn" class="header-neon-btn lang-switcher__btn lang-switcher__btn--toggle" title="Переключить на русский">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <span>EN</span>
           </button>
           <button id="feedback-trigger-btn" class="header-neon-btn feedback-trigger-btn">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-            <span id="lbl-feedback-btn">Отзывы</span>
-          </button>
-          <button id="streamer-trigger-btn" class="header-neon-btn streamer-trigger-btn">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-            <span id="lbl-streamer-btn">Виджет OBS</span>
-          </button>
-          <button id="web-widget-trigger-btn" class="header-neon-btn web-widget-trigger-btn">
-            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-            <span id="lbl-web-widget-btn">Виджет для сайта</span>
+            <span id="lbl-feedback-btn">Feedback</span>
           </button>
         </div>
-      </div>
-    </header>
+      </header>
 
-    <div class="app-layout" style="display: flex; flex-direction: column; gap: 1rem; max-width: 1200px; margin: 0 auto; padding: 1.5rem 1rem;">
-      <nav class="breadcrumbs" id="breadcrumbs" style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.875rem; color: #9ca3af; margin-bottom: 0.5rem;">
-        <a href="../../" class="breadcrumbs__link" id="breadcrumbs-home" style="color: var(--color-primary, #6366f1); text-decoration: none; transition: opacity 0.2s;">Home</a>
-        <span class="breadcrumbs__separator" style="opacity: 0.5;">/</span>
-        <span class="breadcrumbs__link" id="breadcrumbs-games" style="color: #9ca3af;">Games</span>
-        <span class="breadcrumbs__separator" style="opacity: 0.5;">/</span>
-        <span class="breadcrumbs__current" style="color: #f3f4f6; font-weight: 500;">Path of Exile 2</span>
-      </nav>
-
-      <main class="game-page-content" id="game-page-root" data-game-id="path-of-exile-2" style="width: 100%;">
-        
-    <div class="sf-desktop-only">
-      
-    <article class="game-card sf-desktop-card" data-game-id="path-of-exile-2" style="--game-color: #4b6e9c;">
-      <div class="game-card__glow"></div>
-      <div class="game-card__header">
-        <div class="game-card__title-block">
-          <div class="game-card__badge-row">
-            <span class="game-card__pill game-card__pill--early-access">EARLY ACCESS</span>
-            
+      <main class="maintenance-main">
+        <section class="maintenance-card" aria-labelledby="maintenance-title">
+          <div class="maintenance-card__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="10" y1="15" x2="10" y2="9"/><line x1="14" y1="15" x2="14" y2="9"/></svg>
           </div>
-          <h2 class="game-card__title">Path of Exile 2</h2>
-          <p class="game-card__subtitle">Current Season / League: Early Access</p>
-          
-    <p class="game-card__source-info">
-      Source: <span class="game-card__source-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> Path of Exile 2 Official Steam</span> • 
-      <span class="game-card__source-title" title="Path of Exile 2 Full Release Registration - Sign Up and Unlock Exclusive Rewards">Path of Exile 2 Full Release Registration - Sign Up and Unlock Exclusive Rewards</span> published on October 20, 2026 at 12:36 AM • 
-      <a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706692829" target="_blank" rel="noopener noreferrer" class="game-card__source-link" data-analytics-source="official_source" data-source-type="steam_news" data-date-status="official" data-game-id="path-of-exile-2">Read original ↗</a>
-    </p>
-  
-        </div>
-      </div>
-
-      <div class="game-card__body">
-        <section class="game-card__panel game-card__panel--main">
-          <span class="game-card__label">Current Season / League</span>
-          <h3 class="game-card__season">
-            <span>Early Access</span>
-          </h3>
-          <div class="game-card__meta-row">
-            <span>Launch:</span>
-            <span>September 4, 2026 at 03:00 AM</span>
+          <span class="maintenance-card__badge">
+            <span class="maintenance-card__dot" aria-hidden="true"></span>
+            <span id="maintenance-badge-text">Paused</span>
+          </span>
+          <h2 class="maintenance-card__title" id="maintenance-title">SeasonForge is temporarily unavailable</h2>
+          <p class="maintenance-card__desc" id="maintenance-desc">The project is currently on hold and season data is not being updated. Thank you for using SeasonForge.</p>
+          <div class="maintenance-card__actions">
+            <button type="button" class="header-neon-btn feedback-trigger-btn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              <span id="maintenance-feedback-label">Feedback</span>
+            </button>
           </div>
-
-          <div class="game-card__progress-block">
-            <div class="game-card__progress-meta">
-              <span>Season progress:</span>
-            </div>
-            
-    <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
-      <div class="progress-bar__label">50%</div>
-      <div class="progress-bar__track">
-        <div class="progress-bar__fill" style="width: 50%; "></div>
-      </div>
-    </div>
-  
-          </div>
-          
-      <div class="game-card__events-tray">
-        <div class="game-card__events-header">
-          <span class="game-card__events-label">UPCOMING STAGES & TESTS:</span>
-        </div>
-        <div class="game-card__events-list">
-        <div class="game-card__event-row">
-          <span class="game-card__event-tag game-card__event-tag--launch">LAUNCH</span>
-          <span class="game-card__event-row-title">Path of Exile 2: Forbidden Rites Launch</span>
-          <span class="game-card__event-row-date">Sep 4, 2026</span>
-        </div>
-      
-        <div class="game-card__event-row">
-          <span class="game-card__event-tag game-card__event-tag--event">EVENT</span>
-          <span class="game-card__event-row-title">ExileCon 2026</span>
-          <span class="game-card__event-row-date">Nov 6, 2026 — Nov 8, 2026</span>
-        </div>
-      
-        <div class="game-card__event-row">
-          <span class="game-card__event-tag game-card__event-tag--event">EVENT</span>
-          <span class="game-card__event-row-title">ExileCon 2026 Livestream Keynote</span>
-          <span class="game-card__event-row-date">Nov 6, 2026</span>
-        </div>
-      </div>
-      </div>
-    
-          
         </section>
-
-        <section class="game-card__panel game-card__panel--side">
-          <div class="game-card__side-header">
-            <div class="game-card__side-top-row">
-              <span class="game-card__side-label">Next season in:</span>
-              <div class="game-card__badge-wrapper"><span class="verification-badge verification-badge--official" data-tooltip="Official ExileCon 2026 presentation &amp; 1.0 reveal dates" style="cursor: help;">Official</span></div>
-            </div>
-            <h3 class="game-card__side-season-name" title="1.0 Full Release">1.0 Full Release</h3>
-            
-              <div class="game-card__side-date-row" title="December 11, 2026 at 09:00 PM">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="game-card__side-date-icon">
-                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
-                  <line x1="16" y1="2" x2="16" y2="6"></line>
-                  <line x1="8" y1="2" x2="8" y2="6"></line>
-                  <line x1="3" y1="10" x2="21" y2="10"></line>
-                </svg>
-                <span class="game-card__side-date">Dec 11, 2026</span>
-              </div>
-            
-          </div>
-          
-    <div class="game-card__countdown">
-      <div class="game-card__countdown-item"><strong data-countdown="days">49</strong><span>days</span></div>
-      <div class="game-card__countdown-item"><strong data-countdown="hours">22</strong><span>hours</span></div>
-      <div class="game-card__countdown-item"><strong data-countdown="minutes">0</strong><span>min</span></div>
-      <div class="game-card__countdown-item"><strong data-countdown="seconds">58</strong><span>sec</span></div>
-    </div>
-  
-          <a class="game-card__developer" href="https://pathofexile2.com" target="_blank" rel="noopener noreferrer" title="Grinding Gear Games">
-            <div class="game-card__developer-icon">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="3"></circle>
-                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
-              </svg>
-            </div>
-            <div class="game-card__developer-info">
-              <span class="game-card__developer-label">Developer</span>
-              <strong class="game-card__developer-name">Grinding Gear Games</strong>
-            </div>
-          </a>
-        </section>
-      </div>
-
-      
-      <section class="game-card__panel game-card__panel--features">
-        <div class="game-card__features-header">
-          <span class="game-card__label"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="game-card__features-compass"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg> KEY FEATURES & INNOVATIONS:</span>
-          <button type="button" class="game-card__features-toggle-btn" id="btn-toggle-features" data-action="toggle-features" data-label-show="Show features & patch notes ▾" data-label-hide="Hide details ▴">Show features & patch notes ▾</button>
-        </div>
-        <div class="game-card__features-body" id="game-card-features-body">
-          <ul class="game-card__feature-grid">
-      <li class="game-card__feature-item">
-        <span class="game-card__feature-check"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class=""><polyline points="20 6 9 17 4 12"/></svg></span>
-        <span class="game-card__feature-text">Steam Deck Verified</span>
-      </li>
-    
-      <li class="game-card__feature-item">
-        <span class="game-card__feature-check"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class=""><polyline points="20 6 9 17 4 12"/></svg></span>
-        <span class="game-card__feature-text">Duelist Class playable at 1.0 Launch</span>
-      </li>
-    
-      <li class="game-card__feature-item">
-        <span class="game-card__feature-check"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class=""><polyline points="20 6 9 17 4 12"/></svg></span>
-        <span class="game-card__feature-text">Pre-registration milestone cosmetic rewards</span>
-      </li>
-    </ul>
-        </div>
-      </section>
-    
-      <div class="game-card__watermark">
-        <img src="../../assets/logo.png" alt="SeasonForge Logo" class="game-card__watermark-logo" />
-        <span class="game-card__watermark-dot">•</span>
-        <span class="game-card__watermark-text">seasonforge.online</span>
-      </div>
-    </article>
-  
-    </div>
-    <div class="sf-mobile-only">
-      
-    <article class="game-card sf-mobile-card" data-game-id="path-of-exile-2" style="--game-color: #4b6e9c;">
-      <div class="game-card__glow"></div>
-      <div class="game-card__header">
-        <div class="game-card__title-block">
-          <div class="game-card__badge-row">
-            <span class="game-card__pill game-card__pill--early-access">EARLY ACCESS</span>
-            
-          </div>
-          <h2 class="game-card__title">Path of Exile 2</h2>
-          <p class="game-card__subtitle">Current Season / League: Early Access</p>
-          
-    <p class="game-card__source-info">
-      Source: <span class="game-card__source-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class=""><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8V6Z"/></svg> Path of Exile 2 Official Steam</span> • 
-      <span class="game-card__source-title" title="Path of Exile 2 Full Release Registration - Sign Up and Unlock Exclusive Rewards">Path of Exile 2 Full Release Registration - Sign Up and Unlock Exclusive Rewards</span> published on October 20, 2026 at 12:36 AM • 
-      <a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706692829" target="_blank" rel="noopener noreferrer" class="game-card__source-link" data-analytics-source="official_source" data-source-type="steam_news" data-date-status="official" data-game-id="path-of-exile-2">Read original ↗</a>
-    </p>
-  
-        </div>
-      </div>
-
-      <div class="game-card__body">
-        <section class="game-card__panel game-card__panel--main">
-          <span class="game-card__label">Current Season / League</span>
-          <h3 class="game-card__season">
-            <span>Early Access</span>
-          </h3>
-          <div class="game-card__meta-row">
-            <span>Launch:</span>
-            <span>September 4, 2026 at 03:00 AM</span>
-          </div>
-
-          <div class="game-card__progress-block">
-            <div class="game-card__progress-meta">
-              <span>Season progress:</span>
-            </div>
-            
-    <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
-      <div class="progress-bar__label">50%</div>
-      <div class="progress-bar__track">
-        <div class="progress-bar__fill" style="width: 50%; "></div>
-      </div>
-    </div>
-  
-          </div>
-          
-      <div class="game-card__events-tray">
-        <div class="game-card__events-header">
-          <span class="game-card__events-label">In-Game Events</span>
-        </div>
-        <div class="game-card__events-list">
-        <div class="game-card__event-pill game-card__event-pill--special" title="Path of Exile 2: Forbidden Rites Launch (from Sep 4, 2026)">
-          <div class="game-card__event-pill-header">
-            <span class="game-card__event-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class=""><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
-            <span class="game-card__event-title">Path of Exile 2: Forbidden Rites Launch</span>
-          </div>
-          <span class="game-card__event-date">from Sep 4, 2026</span>
-        </div>
-      
-        <div class="game-card__event-pill game-card__event-pill--special" title="ExileCon 2026 (Nov 6, 2026 — Nov 8, 2026)">
-          <div class="game-card__event-pill-header">
-            <span class="game-card__event-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class=""><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
-            <span class="game-card__event-title">ExileCon 2026</span>
-          </div>
-          <span class="game-card__event-date">Nov 6, 2026 — Nov 8, 2026</span>
-        </div>
-      
-        <div class="game-card__event-pill game-card__event-pill--special" title="ExileCon 2026 Livestream Keynote (from Nov 6, 2026)">
-          <div class="game-card__event-pill-header">
-            <span class="game-card__event-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class=""><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></span>
-            <span class="game-card__event-title">ExileCon 2026 Livestream Keynote</span>
-          </div>
-          <span class="game-card__event-date">from Nov 6, 2026</span>
-        </div>
-      </div>
-      </div>
-    
-          
-        </section>
-
-        <section class="game-card__panel game-card__panel--side">
-          <div class="game-card__side-header">
-            <div class="game-card__side-top-row">
-              <span class="game-card__side-label">Next season in:</span>
-              <div class="game-card__badge-wrapper"><span class="verification-badge verification-badge--official" data-tooltip="Official ExileCon 2026 presentation &amp; 1.0 reveal dates" style="cursor: help;">Official</span></div>
-            </div>
-            <h3 class="game-card__side-season-name" title="1.0 Full Release">1.0 Full Release</h3>
-            
-              <div class="game-card__side-date-row" title="December 11, 2026 at 09:00 PM">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="game-card__side-date-icon">
-                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
-                  <line x1="16" y1="2" x2="16" y2="6"></line>
-                  <line x1="8" y1="2" x2="8" y2="6"></line>
-                  <line x1="3" y1="10" x2="21" y2="10"></line>
-                </svg>
-                <span class="game-card__side-date">Dec 11, 2026</span>
-              </div>
-            
-          </div>
-          
-    <div class="game-card__countdown">
-      <div class="game-card__countdown-item"><strong data-countdown="days">49</strong><span>days</span></div>
-      <div class="game-card__countdown-item"><strong data-countdown="hours">22</strong><span>hours</span></div>
-      <div class="game-card__countdown-item"><strong data-countdown="minutes">0</strong><span>min</span></div>
-      <div class="game-card__countdown-item"><strong data-countdown="seconds">58</strong><span>sec</span></div>
-    </div>
-  
-          <a class="game-card__developer" href="https://pathofexile2.com" target="_blank" rel="noopener noreferrer" title="Grinding Gear Games">
-            <div class="game-card__developer-icon">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="3"></circle>
-                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
-              </svg>
-            </div>
-            <div class="game-card__developer-info">
-              <span class="game-card__developer-label">Developer</span>
-              <strong class="game-card__developer-name">Grinding Gear Games</strong>
-            </div>
-          </a>
-        </section>
-      </div>
-
-      
-      <section class="game-card__panel game-card__panel--features">
-        <div class="game-card__features-header">
-          <span class="game-card__label"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="game-card__features-compass"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg> KEY FEATURES & INNOVATIONS:</span>
-          <button type="button" class="game-card__features-toggle-btn" data-action="toggle-features" data-label-show="Show features & patch notes ▾" data-label-hide="Hide details ▴">Show features & patch notes ▾</button>
-        </div>
-        <div class="game-card__features-body">
-          <ul class="game-card__feature-grid">
-      <li class="game-card__feature-item">
-        <span class="game-card__feature-check"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class=""><polyline points="20 6 9 17 4 12"/></svg></span>
-        <span class="game-card__feature-text">Steam Deck Verified</span>
-      </li>
-    
-      <li class="game-card__feature-item">
-        <span class="game-card__feature-check"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class=""><polyline points="20 6 9 17 4 12"/></svg></span>
-        <span class="game-card__feature-text">Duelist Class playable at 1.0 Launch</span>
-      </li>
-    
-      <li class="game-card__feature-item">
-        <span class="game-card__feature-check"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class=""><polyline points="20 6 9 17 4 12"/></svg></span>
-        <span class="game-card__feature-text">Pre-registration milestone cosmetic rewards</span>
-      </li>
-    </ul>
-        </div>
-      </section>
-    
-      <div class="game-card__watermark">
-        <img src="../../assets/logo.png" alt="SeasonForge Logo" class="game-card__watermark-logo" />
-        <span class="game-card__watermark-dot">•</span>
-        <span class="game-card__watermark-text">seasonforge.online</span>
-      </div>
-    </article>
-  
-    </div>
-  
       </main>
 
-      <!-- About Section -->
-      <section class="game-card__panel game-card__panel--about" id="about-section" style="margin-top: 1rem; width: 100%;">
-        <div class="game-card__features-header">
-          <span class="game-card__label"><svg class="game-card__features-compass" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 4px;"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg> <span id="lbl-about-title">About Seasons</span></span>
-        </div>
-        <div class="game-card__about-content" id="about-content" style="padding: 1.25rem; line-height: 1.7; color: #d1d5db; font-size: 0.95rem; white-space: pre-line;">
-          Path of Exile 2 is a next-generation action RPG developed by Grinding Gear Games. Set years after the original game, it introduces a brand new campaign, reworked class mechanics, a new skill gem system, and improved graphical fidelity. It shares a co-existing endgame and microtransactions with the original Path of Exile, with seasons running concurrently.
-        </div>
-      </section>
-
-      <!-- Embedded bilingual content for zero-fetch translation -->
-      <script type="application/json" id="about-translations-data">{"en":"Path of Exile 2 is a next-generation action RPG developed by Grinding Gear Games. Set years after the original game, it introduces a brand new campaign, reworked class mechanics, a new skill gem system, and improved graphical fidelity. It shares a co-existing endgame and microtransactions with the original Path of Exile, with seasons running concurrently.","ru":"Path of Exile 2 — это action RPG нового поколения, разработанная Grinding Gear Games. Действие игры разворачивается спустя годы после событий первой части, предлагая совершенно новую кампанию, переработанную механику классов, новую систему камней умений и улучшенную графику. Игра делит общий эндгейм и микротранзакции с оригинальной Path of Exile, а сезоны запускаются параллельно."}</script>
-
-      <!-- Season Timeline Section -->
-      <section class="game-card__panel game-card__panel--history" id="history-section" style="margin-top: 1rem; width: 100%;">
-        <div class="game-card__features-header">
-          <span class="game-card__label"><svg class="game-card__features-compass" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle; margin-right: 4px;"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> <span id="lbl-history-title">Season Timeline</span></span>
-        </div>
-        <div class="game-card__history-table-container" style="overflow-x: auto; padding: 0.5rem 0;">
-          <table class="history-table" style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.9rem; color: #d1d5db;">
-            <thead>
-              <tr style="border-bottom: 2px solid #374151;">
-                <th id="lbl-th-season" style="padding: 0.75rem 0.5rem; color: #9ca3af;">Season</th>
-                <th id="lbl-th-start" style="padding: 0.75rem 0.5rem; color: #9ca3af;">Start Date</th>
-                <th id="lbl-th-end" style="padding: 0.75rem 0.5rem; color: #9ca3af;">End Date</th>
-                <th id="lbl-th-duration" style="padding: 0.75rem 0.5rem; color: #9ca3af;">Duration</th>
-                <th id="lbl-th-link" style="padding: 0.75rem 0.5rem; color: #9ca3af;">Announcement</th>
-              </tr>
-            </thead>
-            <tbody id="history-table-body">
-              
-            <tr style="border-bottom: 1px solid #1f2937;">
-              <td style="padding: 0.75rem 0.5rem; font-weight: 600;">
-                <a href="./040-fate-of-the-vaal/" class="history-table__season-link" style="color: #818cf8; text-decoration: none; transition: color 0.2s;">0.4.0: Fate of the Vaal →</a>
-              </td>
-              <td style="padding: 0.75rem 0.5rem;" data-label="Start">Dec 13, 2025</td>
-              <td style="padding: 0.75rem 0.5rem;" data-label="End">May 29, 2026</td>
-              <td style="padding: 0.75rem 0.5rem;" data-label="Duration">167 days</td>
-              <td style="padding: 0.75rem 0.5rem;"><a href="https://pathofexile2.com" target="_blank" rel="noopener noreferrer" class="history-table__link"><span class="lbl-official-source-text">Official Source</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.85; margin-left: 2px;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a></td>
-            </tr>
-          
-
-            <tr style="border-bottom: 1px solid #1f2937;">
-              <td style="padding: 0.75rem 0.5rem; font-weight: 600;">
-                <a href="./030-rise-of-the-abyssal/" class="history-table__season-link" style="color: #818cf8; text-decoration: none; transition: color 0.2s;">0.3.0: Rise of the Abyssal →</a>
-              </td>
-              <td style="padding: 0.75rem 0.5rem;" data-label="Start">Aug 15, 2025</td>
-              <td style="padding: 0.75rem 0.5rem;" data-label="End">Dec 13, 2025</td>
-              <td style="padding: 0.75rem 0.5rem;" data-label="Duration">120 days</td>
-              <td style="padding: 0.75rem 0.5rem;"><a href="https://pathofexile2.com" target="_blank" rel="noopener noreferrer" class="history-table__link"><span class="lbl-official-source-text">Official Source</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.85; margin-left: 2px;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a></td>
-            </tr>
-          
-
-            <tr style="border-bottom: 1px solid #1f2937;">
-              <td style="padding: 0.75rem 0.5rem; font-weight: 600;">
-                <a href="./020-early-access-launch/" class="history-table__season-link" style="color: #818cf8; text-decoration: none; transition: color 0.2s;">0.2.0: Early Access Launch →</a>
-              </td>
-              <td style="padding: 0.75rem 0.5rem;" data-label="Start">May 30, 2025</td>
-              <td style="padding: 0.75rem 0.5rem;" data-label="End">Aug 15, 2025</td>
-              <td style="padding: 0.75rem 0.5rem;" data-label="Duration">77 days</td>
-              <td style="padding: 0.75rem 0.5rem;"><a href="https://pathofexile2.com" target="_blank" rel="noopener noreferrer" class="history-table__link"><span class="lbl-official-source-text">Official Source</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.85; margin-left: 2px;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a></td>
-            </tr>
-          
-
-            <tr style="border-bottom: 1px solid #1f2937;">
-              <td style="padding: 0.75rem 0.5rem; font-weight: 600;">
-                <a href="./010-closed-beta-test/" class="history-table__season-link" style="color: #818cf8; text-decoration: none; transition: color 0.2s;">0.1.0: Closed Beta Test →</a>
-              </td>
-              <td style="padding: 0.75rem 0.5rem;" data-label="Start">Nov 15, 2024</td>
-              <td style="padding: 0.75rem 0.5rem;" data-label="End">May 30, 2025</td>
-              <td style="padding: 0.75rem 0.5rem;" data-label="Duration">196 days</td>
-              <td style="padding: 0.75rem 0.5rem;"><a href="https://pathofexile2.com" target="_blank" rel="noopener noreferrer" class="history-table__link"><span class="lbl-official-source-text">Official Source</span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.85; margin-left: 2px;"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg></a></td>
-            </tr>
-          
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      <!-- Embedded history translations data -->
-      <script type="application/json" id="history-translations-data">[{"season":{"en":"0.4.0: Fate of the Vaal","ru":"0.4.0: Fate of the Vaal"},"startDate":"2025-12-13","endDate":"2026-05-29","sourceUrl":"https://pathofexile2.com"},{"season":{"en":"0.3.0: Rise of the Abyssal","ru":"0.3.0: Rise of the Abyssal"},"startDate":"2025-08-15","endDate":"2025-12-13","sourceUrl":"https://pathofexile2.com"},{"season":{"en":"0.2.0: Early Access Launch","ru":"0.2.0: Early Access Launch"},"startDate":"2025-05-30","endDate":"2025-08-15","sourceUrl":"https://pathofexile2.com"},{"season":{"en":"0.1.0: Closed Beta Test","ru":"0.1.0: Closed Beta Test"},"startDate":"2024-11-15","endDate":"2025-05-30","sourceUrl":"https://pathofexile2.com"}]</script>
-
-      <!-- Useful Links Section -->
-      <section class="game-card__panel game-card__panel--links" id="links-section" style="margin-top: 1rem; width: 100%;">
-        <div class="game-card__features-header">
-          <span class="game-card__label"><span class="game-card__features-compass" style="display: inline-flex; align-items: center;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></span> <span id="lbl-links-title">Useful Links</span></span>
-        </div>
-        <div class="game-card__links-grid" id="links-grid">
-          
-              <div class="game-card__link-item">
-                <span class="game-card__link-category">Official</span>
-                <a href="https://pathofexile2.com" target="_blank" class="game-card__link-anchor">Official Website</a>
-              </div>
-            
-
-              <div class="game-card__link-item">
-                <span class="game-card__link-category">Community</span>
-                <a href="https://discord.gg/pathofexile" target="_blank" class="game-card__link-anchor">Official Discord</a>
-              </div>
-            
-
-              <div class="game-card__link-item">
-                <span class="game-card__link-category">Community</span>
-                <a href="https://www.reddit.com/r/pathofexile/" target="_blank" class="game-card__link-anchor">Reddit Subreddit</a>
-              </div>
-            
-
-              <div class="game-card__link-item">
-                <span class="game-card__link-category">Official</span>
-                <a href="https://store.steampowered.com/app/2694490/Path_of_Exile_2/" target="_blank" class="game-card__link-anchor">Steam Store Page</a>
-              </div>
-            
-        </div>
-      </section>
-
-      <!-- Embedded links translations data -->
-      <script type="application/json" id="links-translations-data">[{"category":"Official","label":{"en":"Official Website","ru":"Официальный сайт"},"url":"https://pathofexile2.com"},{"category":"Community","label":{"en":"Official Discord","ru":"Официальный Discord"},"url":"https://discord.gg/pathofexile"},{"category":"Community","label":{"en":"Reddit Subreddit","ru":"Сообщество Reddit"},"url":"https://www.reddit.com/r/pathofexile/"},{"category":"Official","label":{"en":"Steam Store Page","ru":"Страница в Steam"},"url":"https://store.steampowered.com/app/2694490/Path_of_Exile_2/"}]</script>
-
-      <!-- FAQ Section -->
-      <section class="game-card__panel game-card__panel--faq" id="faq-section" style="margin-top: 1rem; width: 100%;">
-        <div class="game-card__features-header">
-          <span class="game-card__label"><span class="game-card__features-compass" style="display: inline-flex; align-items: center;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span> <span id="lbl-faq-title">Frequently Asked Questions</span></span>
-        </div>
-        <div class="game-card__faq-list" id="faq-list" style="padding: 1rem; display: flex; flex-direction: column; gap: 1rem;">
-          
-              <div class="faq-item" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 0.75rem; padding: 1rem 1.25rem;">
-                <h3 class="faq-item__question" style="font-size: 0.95rem; font-weight: 700; color: #f3f4f6; margin-top: 0; margin-bottom: 0.5rem;">When is the next Path of Exile 2 league start date?</h3>
-                <p class="faq-item__answer" style="font-size: 0.875rem; color: #9ca3af; line-height: 1.6; margin: 0;">You can check the exact launch date, status, and live countdown timer for the upcoming Path of Exile 2 season right on this page.</p>
-              </div>
-            
-
-              <div class="faq-item" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 0.75rem; padding: 1rem 1.25rem;">
-                <h3 class="faq-item__question" style="font-size: 0.95rem; font-weight: 700; color: #f3f4f6; margin-top: 0; margin-bottom: 0.5rem;">Where can I view the Path of Exile 2 release date countdown?</h3>
-                <p class="faq-item__answer" style="font-size: 0.875rem; color: #9ca3af; line-height: 1.6; margin: 0;">SeasonForge provides a live countdown timer showing remaining days, hours, and minutes until the Path of Exile 2 season launch.</p>
-              </div>
-            
-
-              <div class="faq-item" style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 0.75rem; padding: 1rem 1.25rem;">
-                <h3 class="faq-item__question" style="font-size: 0.95rem; font-weight: 700; color: #f3f4f6; margin-top: 0; margin-bottom: 0.5rem;">How long do Path of Exile 2 seasons typically last?</h3>
-                <p class="faq-item__answer" style="font-size: 0.875rem; color: #9ca3af; line-height: 1.6; margin: 0;">Path of Exile 2 seasons generally run for approximately 3 to 4 months alongside official content updates.</p>
-              </div>
-            
-        </div>
-      </section>
-
-      <!-- Embedded FAQ translations data -->
-      <script type="application/json" id="faq-translations-data">[{"question":{"en":"When is the next Path of Exile 2 league start date?","ru":"Когда дата начала следующей лиги Path of Exile 2?"},"answer":{"en":"You can check the exact launch date, status, and live countdown timer for the upcoming Path of Exile 2 season right on this page.","ru":"Точную дату запуска, статус и живой таймер обратного отсчета до следующего сезона Path of Exile 2 можно отслеживать прямо на этой странице."}},{"question":{"en":"Where can I view the Path of Exile 2 release date countdown?","ru":"Где посмотреть отсчет времени до релиза новой лиги Path of Exile 2?"},"answer":{"en":"SeasonForge provides a live countdown timer showing remaining days, hours, and minutes until the Path of Exile 2 season launch.","ru":"SeasonForge предоставляет интерактивный таймер с отсчетом дней, часов и минут до старта сезона Path of Exile 2."}},{"question":{"en":"How long do Path of Exile 2 seasons typically last?","ru":"Сколько обычно длится сезон в Path of Exile 2?"},"answer":{"en":"Path of Exile 2 seasons generally run for approximately 3 to 4 months alongside official content updates.","ru":"Сезоны в Path of Exile 2 обычно длятся около 3–4 месяцев параллельно с выходом крупных контентных обновлений."}}]</script>
+      <footer class="maintenance-footer">
+        <span class="app-footer__copy">© 2026 SeasonForge</span>
+      </footer>
     </div>
-
-    <footer class="app-footer">
-      <span class="app-footer__copy" id="lbl-footer-copy">© 2026 SeasonForge. ARPG Season Tracker.</span>
-      <div class="app-footer__links">
-        <a href="../../changelog/" class="app-footer__link" id="lbl-footer-changelog">Changelog</a>
-        <a href="../../privacy/" class="app-footer__link" id="lbl-footer-privacy">Privacy Policy</a>
-      </div>
-    </footer>
-
-    <nav class="mobile-nav" id="mobile-nav">
-      <a href="../../" class="mobile-nav__btn" id="mob-btn-tracker" style="text-decoration: none;">
-        <span class="mobile-nav__icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-        </span>
-        <span class="mobile-nav__label" id="mob-lbl-tracker">Главная</span>
-        <span class="mobile-nav__indicator"></span>
-      </a>
-      <a href="../../#timeline" class="mobile-nav__btn" id="mob-btn-timeline" style="text-decoration: none;">
-        <span class="mobile-nav__icon">
-          <svg width="22" height="22" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="50" r="8"/><circle cx="50" cy="50" r="14"/><circle cx="86" cy="50" r="8"/><path d="M22 50H36"/><path d="M64 50H78"/></svg>
-        </span>
-        <span class="mobile-nav__label" id="mob-lbl-timeline">Хронология</span>
-        <span class="mobile-nav__indicator"></span>
-      </a>
-      <a href="../../changelog/" class="mobile-nav__btn" id="mob-btn-changelog" style="text-decoration: none;">
-        <span class="mobile-nav__icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
-        </span>
-        <span class="mobile-nav__label" id="mob-lbl-changelog">Чейнджлог</span>
-        <span class="mobile-nav__indicator"></span>
-      </a>
-      <button class="mobile-nav__btn" id="mob-btn-more">
-        <span class="mobile-nav__icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7.5" height="7.5" rx="2.5"/><rect x="13" y="3.5" width="7.5" height="7.5" rx="2.5"/><rect x="13" y="13" width="7.5" height="7.5" rx="2.5"/><rect x="3.5" y="13" width="7.5" height="7.5" rx="2.5"/></svg>
-        </span>
-        <span class="mobile-nav__label" id="mob-lbl-more">Ещё</span>
-        <span class="mobile-nav__indicator"></span>
-      </button>
-    </nav>
 
     <div id="toast-root"></div>
     <div id="modal-root"></div>
-    <script type="module" src="../../src/game-page.js?v=2.3.13"></script>
+    <script type="module" src="../../src/maintenance.js?v=2.3.15"></script>
   </body>
 </html>
